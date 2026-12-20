@@ -1,0 +1,215 @@
+# Changelog
+
+## 0.1.0, build 9 (30 December 2026)
+
+- **LordMouse no longer closes by itself, on rare occasions, when a spoken conversation ends (Mac).**
+- **An update no longer takes away an answer you are still reading or a question you are thinking about (Mac)**, and says so when LordMouse stops watching for something.
+- **LordMouse finds the newest update (Mac)**, also when an older download is still in the same release, and it finishes what it is doing before it restarts.
+- **Stop on the phone ends a spoken conversation (Mac)**, so the phone can ask for something itself. A request that is too long for the phone says so instead of vanishing.
+- **"Submit Payment", "Confirm payment", "Send money" and "Renew subscription" count as paying (Mac)**, so LordMouse asks before it presses them.
+- **Paying always asks first (Mac)**, now also when Return or Space presses the Buy button, or Return sends off a form with one, and you chose "Never, except paying".
+- **An AI agent can stop its own request (Mac)**, also by Esc or a cancel in its own app, and closing that app or turning agents off in Settings stops it too. Before, LordMouse went on until it was done.
+- **No AI is used before you have seen in Setup what it is sent (Mac).** If you close Setup before that step, LordMouse answers on your Mac until you choose one.
+- **A monthly limit of $0 is a limit (Mac)**, not "no limit", and a price may be typed with a comma.
+- **Live voice understands the language you picked (Mac)** also when that names a region, like German (Germany).
+- **The phone page stays paired on an iPhone's Home Screen**: paste the link from Settings into it once.
+- **"Before paying or sending" (Mac)**, a new choice for when LordMouse asks, in Settings > Control. It asks before paying, before anything goes out to others (sending, posting, sharing, calling), and before it goes to a web address you didn’t give. Links on a page, deleting, closing and quitting go ahead. A new Mac starts with it. If you have LordMouse already, nothing changes.
+- **A result is no longer read over your answer (Mac).** After "Was that for me?" LordMouse waits until you have answered, and then reads out what the task came to. After a yes, or a quick no, it could get lost before.
+- **A yes that first sounded like something else has to be said again (Mac)** before a risky step, like "Yet".
+- **Nothing you say to your own OpenAI or Groq key gets lost or mixed up (Mac)** when you press the shortcut again soon, and a quick tap no longer stops what you just asked for. While LordMouse waits for your answer, nothing you say is sent there.
+- **An AI never pastes into a password field (Mac)**, whether by keys, a button or a menu.
+- **Updates are safer (Mac).** LordMouse installs only versions that Apple has notarized and that match GitHub's checksum, and a failed update leaves nothing behind.
+- **A button that offers no press to other apps is clicked now (Mac).** LordMouse thought it had pressed it.
+- **A held key stays down in a slow app (Mac)**, and lets go in time, when a box opens, and when you say "let go" early.
+- **"Write an email to Rosa" no longer types those words when no cloud AI is chosen (Mac).** It says that this takes a cloud AI.
+- **Clicks and drags in drawings and games are noticed (Mac)**, also when only the picture changes.
+- **Guide Mode turned on during a task is for the next one, and the panel says so (Mac).** It said that nothing is pressed while the task went on pressing.
+- **Connecting AI apps keeps your comments, or a copy of them (Mac)**, leaves a linked settings file linked, and finds a Codex entry written by hand. A phone you removed stays removed.
+- **What you say while an AI agent's task runs stays yours (Mac).** It comes next as your own request, also when that task fails or you said it just as the task ended, and the agent can't read it.
+- **Listening with your own OpenAI or Groq key (Mac).** Off until you choose it in Settings > General. Then one of them writes down what you say while you hold the shortcut. Your Mac still hears everything else, every yes, and all you say while a task runs, and it takes over when the company can’t be reached. It costs a little and counts toward your monthly limit.
+- **Live voice says more clearly why OpenAI turned your key away (Mac).** It blamed the country you’re in, also when the key wasn’t allowed to use live voice.
+- **A phone can only say no to live voice (Mac).** A yes is a press at your Mac, and the phone says so. Stop on the phone ends live voice while it listens or talks, and the microphone goes off. During a step it stops that step.
+- **Setup asks which language you speak to it in (Mac).** It begins with your Mac’s own, and names it. For a region Apple has no speech for, like German in India, it now always picks the same kind of that language.
+- **The small strip shows whole messages (Mac)**, like what went wrong or what it heard, instead of one cut-off line.
+- **A held key lets go when a popover opens (Mac)**, also one that hangs on a button.
+- **Codex gets the same priority as Claude Code (Mac)** when the Mac is busy with something else.
+- **A new Mac starts with much more on (Mac)**: your Claude plan as the AI, pictures of the whole screen for a cloud AI, "Hey LordMouse", conversations that go on, phone control, AI agents, a steadied pointer, showing in screenshots, opening at login, daily update checks, telling the AI of new files and past tasks, going back to a website that is open already, the pace Fast and questions only before paying, sending or going to a web address you didn’t give. Setup says so. If you have LordMouse already, nothing changes.
+- **"Was that for me?" is asked out loud (Mac)**, not only shown, when responses are read out. LordMouse finishes an answer first, and your time to answer begins once it has asked. It stays quiet while others talk or something plays.
+- **LordMouse's own panel makes room (Mac)** when it lies where LordMouse scrolls or has to click for real.
+- **Safer drags and held keys (Mac).** Nothing is dropped into another app's window that lies over the place, and a letter, Space or arrow key held for you lets go when a box comes up, so it chooses nothing there.
+- **What you copy while LordMouse pastes is no longer lost (Mac).**
+- **Misheard words are put right in what the AI types or sends for you (Mac)**, not only names. It tells you which word it changed, and asks first when it isn't sure.
+- **"Never, except paying" (Mac)** asks only before paying or buying. Quitting, closing, sending, deleting and shutting down go ahead without a question.
+- **"Was that for me?" no longer gets in the way of a task (Mac).** The task goes on while LordMouse asks. Another request you say yes to is done afterwards, and "never mind" takes it back.
+- **Answer before it has finished talking (Mac).** A "yes" or "no" stops the voice and counts. Before something risky, a yes still has to be said again.
+- **Responses are read out loud unless you turn that off (Mac).** What an AI agent asked for isn't read out.
+- **Less waiting on a busy Mac (Mac)**, or when a window keeps writing.
+- **The small arrow can stay beside your pointer between tasks (Mac).** Off until you turn on "Also between tasks" in Settings > General.
+- **More is kept for "carry on" (Mac).** A request with several steps that begins with closing something is now kept too, and no step begins while LordMouse is closing.
+- **A website tab isn't changed while you type there (Mac)**, and what you were typing to LordMouse comes back after a link or Siri asked for something.
+- **Muting one app says so when it can't be sure (Mac)**, and which permission to look at if you still hear the app.
+- **Japanese words in pictures are read on every Mac**, also on one that isn't set to Japanese. Looking up past tasks is about twenty times quicker.
+- **170 more things, big and small (Mac).** None of it has been tried yet with a real microphone, phone or browser. The ones to know:
+- **Stopping by voice works when others are talking (Mac).** "Cancel that", "LordMouse, stop" and "oh my god, stop!" count too, and "stop! Open Calculator" does both. A second stop puts the panel away.
+- **A yes has to be yours (Mac).** A spoken yes to something risky doesn't count while a video plays or people talk, or if it came before the question. Letting in an agent, a phone or a link takes a press of the button.
+- **"Was that for me?" is answered out loud (Mac)**: "yes", "okay" or "no". While others talk it asks for "LordMouse, yes".
+- **Carry on for a week (Mac).** Also with a task that failed, waited for an answer or was stopped: say "carry on with the last task" or choose it in the menu. What is kept is encrypted, and only goes on with the AI it was begun with.
+- **Work behind your other windows (Mac).** LordMouse does its task in one app while you use another. Before a step that needs that app in front, it asks at “Only when it matters” and “Before every step”; at the other settings it waits for a pause in your typing and clicking, and leaves the step out if none comes. Turn it on in Settings > Control, or say "in the background".
+- **Mute a single app (Mac, macOS 14.2).** "Mute the song" silences only what plays. Not tried for real yet: macOS asks once for system audio, and LordMouse throws that sound away.
+- **Schedules keep running (Mac).** A workflow that missed one time used to stay silent until LordMouse was opened again.
+- **History and screen memory keep less (Mac).** No passwords, codes or card numbers, nothing said in private windows, and no sign-ins in web addresses. Screen memory is locked with a key in your Keychain, stays out of backups and takes 1 GB at most.
+- **The phone link comes back by itself (Mac)** after sleep, another Wi-Fi or a dead connection. Requests from a phone always ask before something risky, and the phone says when the Mac is locked.
+- **A second language to speak in (Mac, macOS 26)**, beside the first. Off until you choose one in Settings.
+- **The AI gives up less easily (Mac).** When it's stuck it starts afresh another way, and at the step limit it asks whether to go on. It says "done" once you can see it, waits while you type a password, and asks before sending or paying twice after a crash.
+- **New in Settings > AI (Mac)**: read words in pictures on this Mac, without sending the picture, and send the whole screen instead of the window. The second is off until you turn it on.
+- **What the AI you chose learns (Mac)**: for 15 minutes, on which website your last requests ended and which files they made, so "now mail that file" works. No other AI is told. At “Only when it matters” and “Before every step”, you see what you copied and are asked before it pastes it. What you copied from a password manager is always asked about.
+- **App names (Mac).** "Photoshop", "claculator" and, when spoken, "the cloud" open the right app. Your own names are put right too.
+- **"Say answers out loud" is now "Play responses out loud" (Mac)**, and says what it does when it's off.
+- **Lock, sleep, log out, restart or shut down (Mac).** Say "lock my Mac" or "restart the computer". Logging out, restarting and shutting down ask first, except at “Before paying or sending”, which a new Mac starts with, and “Never, except paying”. Nothing is forced: apps can still ask about unsaved work. "Log out" alone still means the app or website in front. macOS asks once whether LordMouse may. Force Quit stays forbidden. Not tried for real yet.
+- **"Which apps do I have?", "is Figma installed?" (Mac).** Answered on your Mac, without an AI. An app you just installed is known at once, and a name that was heard wrong gets a "do you mean".
+- **"Was that for me?" (Mac).** In a conversation LordMouse leaves alone what people say to each other, and asks when it isn't sure. In English. Settings > General turns it off. Another request while an AI works, like "open Calculator", now takes that task's place.
+- **Carry on after a close or a crash (Mac).** If LordMouse closes in the middle of an AI task, it offers to carry on at the next start. It never does so by itself, and asks before a step that may have happened already. At “Before paying or sending” it asks only if that step pays or sends, and at “Never, except paying” only if it pays.
+- **The panel shows its state in light (Mac)**: blue while listening, purple while thinking, amber while working, green when done, red when it failed, orange when it asks. A small arrow beside your pointer says the same in a word. Settings can turn the arrow off.
+- **New in Settings (Mac)**: names to expect, how far and how fast it scrolls, and, all off until you turn them on: keep listening after you let go, steady a shaky pointer, go back to a website that is open already, tell the AI about files a task makes, let the AI look up past tasks.
+- **A loudspeaker beside each result (Mac)** reads it out loud, and the AI now keeps a plan for goals with several parts, looks up installed apps, and checks whether a web page took a file it was given.
+- **Plain commands happen at once.** Scrolling, switching tabs and windows, volume, the pointer, clicks and keys no longer go to an AI or wait for LordMouse to read the window. New: "keep scrolling" until you say stop, "volume to 40", "move the window to the left", "switch to the last app", "hold shift", "next tab three times". What isn't clear still goes to your AI, and closing a tab or window asks first at “Only when it matters” and “Before every step”.
+- **Your Claude plan has its own place in Setup (Mac).** "Use my Claude plan" is always there, also before Claude Code is installed, and the steps open right under it. LordMouse notices a sign-in that ran out, says so, and shows Claude Code as working only once it really answers.
+- **Conversations stay out of the way (Mac).** The panel shrinks to a small strip in the corner while LordMouse works, and comes back for a question, an answer or a problem. What simply worked is no longer said aloud. "You said" shows how your request was heard.
+- **It stops listening by itself (Mac)** when it can't make sense of what it hears twice in a row, after three requests that got nowhere, or after a minute with nobody speaking (two when it waits for an answer). Stray words are not guessed at, and a "yes" it isn't sure of approves nothing.
+- **"Pause the song", "next song" (Mac).** Works with whatever is playing, in any app, without an AI. It needs macOS 14.2. While something plays, words LordMouse isn't sure of are left out, as they are probably the song's. Not tried with real music yet.
+- **More languages to speak in (Mac, macOS 26).** Hindi, Dutch, Arabic, Russian, Turkish, Indonesian and others, through Apple's own dictation. Pick yours in Settings > Voice. Answers are read by a voice that fits the letters they are written in. Tried only with recorded English so far.
+- **Use your ChatGPT plan** through Codex, with no API key. Settings and Setup show the three steps: install, sign in, check. The sign-in is Codex's own, and LordMouse never sees it. Codex only thinks: its shell, web search, connectors and other tools stay off, and if LordMouse can't make sure of that, it doesn't use Codex. What you asked never shows in the list of running programs, and a picture for a step is deleted when the step ends. If you set Codex up with your own API key, LordMouse says so and counts the cost.
+- **Click words in apps that don't name their buttons**, such as games, drawings and remote desktops, without a cloud AI. LordMouse reads the words in a picture of the window on your Mac, and normally asks before it clicks one. The picture is never saved or sent. Off until you turn on "Let it see the screen".
+- **Workflows with blanks.** Write `search for {client}` and LordMouse asks for the client each time, in the bar, in a conversation or on your phone. Or say it right away: "run Client report for Acme". `{client=Acme}` has a usual answer, which a scheduled workflow needs. A link can fill them too, and shows you what it puts in. What goes in a blank is only text: it never becomes a request of its own.
+- **"Undo that" takes back what LordMouse did**, in all 11 languages: words it typed, a checkbox, a menu command, a file moved to the Bin. If your last request had several steps, it takes back all of them. There is an Undo button beside the result, in History and in the menu. It leaves alone what has changed since, asks when it isn't sure what the app's own Undo would take back, and says so when something can't come back, such as a sent message.
+- Fixed "undo that" after LordMouse typed something: it pressed ⌘Z, but many Mac apps don't know about words typed that way, so it did nothing or took back something older of yours. "Undo" on its own is still ⌘Z when LordMouse has done nothing there since.
+- **Live voice (preview).** Talk with one AI that hears you, sees the window you're in and answers out loud at once, while LordMouse does the steps. Talk over it and it goes quiet. It uses OpenAI's voice AI with your own key and costs money by the minute, by our estimate a few cents a minute with the smaller one. It's off until you turn it on in Settings > General, and a screen first says what goes to OpenAI: everything the microphone hears, and the words in that window. While it runs, a sign stays on screen with what it's doing, about what it has cost, and End. Esc, the shortcut or "that's all" end it too, and it ends by itself after a minute of silence. It asks before typing, pasting and anything risky, even if you chose never to be asked, and a spoken yes doesn't count: only the button does. The usual listening stays on your Mac, as before.
+- **LordMouse draws on your screen to show you things**: circles, boxes, arrows, lines and a few words, in nine colours. Ask your AI "where is…" or "explain this", or say "circle Save" or "draw a red arrow to Total", which needs no AI. "Circle", "arrow" and "clear the drawing" work in all 11 languages. The drawing moves along when you scroll or move the window, and hides while another window is in front. It goes when you click its ✕, press Esc or ask for the next thing, or by itself after a while. AI agents can use it too.
+- **Checks in a workflow.** A line like `expect "Sent"` waits up to 30 seconds for that text on screen. If it doesn't come up, LordMouse stops there. It works in all 11 languages and needs no AI.
+- **Share workflows as files, and start from ready-made ones.** Opening a file shows every request in it before you save it. Five examples work without an AI.
+- Text in quotes is one thing: `type "wash up, then open the shop"` used to become two requests.
+- **Run Again** in History works for workflows. It took the name for a request.
+- The small text under each section in Settings lines up on the left.
+- **Devin** is in the list of AI agents to connect with one click. That's Windsurf's new name, and it keeps its setup in a new place. OpenCode 2's new setup file works too.
+- An AI agent can only stop what it asked for itself, not what another agent asked. `lordmouse stop` in Terminal still stops any agent's request.
+- Phrases in “curly quotes” are kept together when you search your screen memory. macOS types those by itself, and LordMouse only knew the straight ones.
+- Setup shows what your AI is sent when you open that step again. It was below the edge.
+- A cloud AI's click on a web page that is one big drawing now asks first at “Only when it matters” and “Before every step”, and at “Before paying or sending” if something is written in the box with the cursor. LordMouse took the page's title for the name of the spot.
+- Setup is now four short steps: try it, allow Accessibility, pick your AI, then voice. The first one opens Calculator with one click, before anything is asked. You can put Setup off, and it waits in the menu as "Finish Setup…". If LordMouse quits partway, Setup comes back on the same step. It shows the AIs already on this Mac (Apple Intelligence, Ollama, LM Studio, or ones with a saved key), and checks a new key before saving it.
+- **Updates with the same version number.** From this version on, LordMouse also compares the build number, so it offers a new release that is still called 0.1.0. The first 0.1.0 can't do that: if you have it, download LordMouse again.
+- **The permission step shows it works.** Setup lists the exact clicks for your macOS, waits beside System Settings, and moves on by itself. Then LordMouse really presses 7 in Calculator. If that fails, it says why and what to do. Settings > Control has the same check.
+- **Voice with one button.** The last step shows your shortcut as keys to try, lets you choose others, and warns if macOS uses the same ones. Turn On Voice asks for the microphone, then gets Apple's speech files and shows how far it is. If you said no before, it opens the right page of System Settings. Opening at login is there too, off unless you turn it on.
+- **No talking to nothing.** Hold the shortcut before voice is on, and the bar says so and offers to turn it on. While a task runs, it waits and you can type the change instead.
+- **Easier to install.** The disk image shows where to drag LordMouse. Opened from anywhere else, LordMouse offers to move itself to Applications and reopens from there. An older copy is only replaced after you agree, and goes to the Trash.
+- **Useful before you allow anything.** Without the permission, the bar still opens apps, folders and websites, and offers "Finish Setup…" for the rest.
+- **No AI? No dead end.** Pick "Exact words only" and go on. When a request needs an AI, the bar says so and offers "Choose an AI…". If Apple Intelligence is ready, Setup skips the AI step.
+- Fixed a crash on Macs with no microphone: after trying to listen, the next click closed LordMouse. It now says no microphone was found, and Setup shows it too.
+- **Speaks your language, not just shows it.** Say or type requests in German, Spanish, French, Hindi, Italian, Japanese, Korean, Dutch, Brazilian Portuguese or Simplified Chinese: "öffne den Rechner, dann drücke sieben", "メモを開いて", "desplázate hacia abajo". Opening, pressing, scrolling, typing, searching, undo and copy, numbers, remembering, and several steps in one sentence all work without an AI, and English always works too.
+- **Yes, no and stop in your language.** So do wait, carry on and goodbye in a conversation. Only a clear yes approves a risky step, and "stop" and "no" are heard in every language.
+- **Every message in your language.** Results, questions before a risky step and progress lines used to be in English. An AI answers in the language you asked in.
+- Saying no to cookies needs no extra question in any of the 11 languages, and a blocked website is recognised in browsers that aren't in English.
+- **Asks before risky buttons in every language it speaks.** Until now LordMouse knew "Send", "Delete", "Pay" and "Quit" only in English, so in an app in another language it could press "Löschen" or "送信" without asking. It now knows these words in all 11 languages and in Traditional Chinese. Locking the screen and Force Quit are refused in those languages too.
+- **One request at a time.** Starting something else while a task ran could answer that task's question with yes, and Stop no longer reached it. Now LordMouse says it's busy and shows the running task with its Stop button.
+- **The whole next step is always on screen.** After an answer, the button for the next step could hide part of what it would do. If a step is too long to show, there is no button.
+- **Private browser windows** are left out of screen memory in every language Safari, Firefox, Chrome, Brave and Edge have. Other browsers, such as Arc, aren't saved at all, because LordMouse can't tell their private windows apart.
+- "Tell me when…" and an agent's "wait for" stop reading while you're in an app or on a site you blocked.
+- Fixed another crash: when the microphone couldn't start, holding the shortcut again closed LordMouse.
+- **Corrected what we say about privacy.** If you ask for something in a private browser window, LordMouse reads that window. A cloud AI also gets your saved notes, your instructions and your last few requests. The question about sharing counts now lists everything that is sent.
+- Asks first more reliably. Shortcuts are checked however their keys are written, and Return, ⌘Return and Mail's ⇧⌘D ask before sending on every path, whether you, a cloud AI, your phone or an agent asked.
+- Asks before opening a website you didn't name, except at “Never, except paying”. At “Only when it matters” and “Before every step” it also asks before starting an email to someone you didn't name, or clicking a spot on screen it can't identify.
+- Return asks first in every box that isn't really for searching. "Message to #research" and "Email address" used to count as search boxes because of their names.
+- **Checks a button's name again right before pressing it.** A page can turn "Continue" into "Pay now" while a question waits. If the name changed, the rules start over with the new one, and the question says what it was called before.
+- **An AI agent only ever sees its own requests.** One that called itself “typed” could read what you had asked LordMouse yourself. It still needed your OK to connect. The name an agent gives itself no longer counts for anything, and can’t be one of LordMouse’s own or your phone’s.
+- “Hey LordMouse” keeps listening after a microphone is changed, unplugged or plugged in. If there is none left, it waits for one. Before, it could go quiet until you turned it off and on.
+- Voice on a Mac that can’t run Apple’s newest speech recognition: where macOS says so, LordMouse now uses the older one, still only on your Mac. Before, it said it didn’t know your language.
+- If you share anonymous counts, a request from your phone now counts once. It used to count twice.
+- The line under a question now fits the question. Links, “Remember this” and “Forget everything” used to say what an AI agent may do with your apps. When you asked from your phone, it says you have two minutes, not one.
+- Asks before more buttons at “Only when it matters” and “Before every step”, in all 11 languages: Move to Bin (what British, Australian and Indian Macs call the Trash), Clear History, Clear All, Deactivate Account, Cancel Subscription, Start Free Trial, Upgrade, Place Bid, Book, Reserve, Repost, Invite, Call and Go Live. At “Before paying or sending” it asks before those that pay or reach other people: Start Free Trial, Upgrade, Place Bid, Repost, Invite, Call and Go Live. Reply and Comment ask once something is written in the box, because then they send it.
+- With "Never, except paying, quitting and closing" on, "Empty Trash" could go ahead without a question. Now it asks at “Only when it matters” and “Before every step”.
+- **Typed text never presses Return by itself.** New lines at the end of typed or pasted text are taken off: in Terminal one could run a command with no question. In a terminal, a new line inside the text counts as Return and asks.
+- **Closing a window or tab asks at “Only when it matters” and “Before every step”, however it is done.** With "Never, except paying, quitting and closing", only ⌘W and Close All did. Now Close Window, Close Tab and a window's red button do too, in all 11 languages. Something that only says "Close" doesn't, because it often shuts just a small box, and Settings says so.
+- **Your notes stay private with a Claude plan.** Other programs on your Mac could read them in its list of running programs. They no longer can.
+- Your phone: an old message can't count again after LordMouse restarts, and someone with a photo of your code can't keep your phone out by sending a false hello.
+- Settings no longer freezes while Claude Code is being connected.
+- With a website blocked, the panel and its Stop button no longer freeze for a moment when your phone or an AI agent asks for something while a browser with a very long page is open.
+- Costs for Haiku 5.5 are right for long requests too: above 100,000 tokens it costs more.
+- **Fast in long lists.** In Mail with a full inbox, LordMouse took 30 seconds or more to read the window. Now it takes well under a second, because it reads the rows in view and a few at each end. It says so when it hasn't read the whole list, and never tells you something isn't there just because it stopped reading.
+- **"Show unread messages" finds the filter.** LordMouse used to press the number beside the mailbox, which only says how many there are. It now also looks at menu commands that you name, like View > Filter > Unread, before it settles for a button that merely looks close. In tests this went from 3 to 20 of 22 requests, across the 11 languages.
+- "New email" and other short requests no longer wait about ten seconds in an app with a long list.
+- Choosing a row in a list is reported as done. LordMouse often said it didn't see anything change.
+- Questions about an app you blocked are never answered, also when a request of several steps ends up there.
+- Turning on Guide Mode while a request runs no longer approves that request's steps.
+- Guide Mode changes nothing of LordMouse's own either. "Forget everything" used to clear your notes and instructions there, without a question.
+- Pressing Space on a selected button asks first when it matters, and so do Control-J in Terminal and Shift-Command-Return.
+- Declining an invitation or a request asks first at “Only when it matters” and “Before every step”, in all 11 languages.
+- Copying, reading menus, waiting and zooming stay out of the apps and websites you blocked too.
+- Asking for apple.com.au no longer lets the AI open apple.com without asking.
+- Pressing Space to scroll a page, pause a video or look through a list no longer asks first. On a button it still does.
+- A cloud AI no longer takes "263 unread" in Mail for a button that shows them.
+- **"Show flagged messages" shows them, in 11 languages.** LordMouse used to press Flag or Archive for some of them. When you ask to see something, it now looks at lists, filters and the View menu first, and asks before it presses a button that does something. "Archive only this message" is still a command.
+- **You can ask in another language than the app's.** "Zeige ungelesene Nachrichten" now finds the filter in an English Mail.
+- "Open the email from Dana Li" opens that email. LordMouse often picked another button.
+- Asking for something in a long list looks further down before it opens another row that only shares a word with it, and asks first when it couldn't read the whole list.
+- **Each AI app has a key of its own.** Connect gives it one, so an app that only says it is Cursor can't read what Cursor asked. Apps you connected earlier show a Connect Again button in Settings. `lordmouse history` in Terminal now points to History in the menu.
+- **AI agents reach less.** They can't search your screen memory, don't get your notes when they look at an app, and need your OK before LordMouse keeps watching an app for them. An app they ask for opens only after you let them in, and apps you blocked aren't named to them.
+- An agent's name can't be made to look empty, or stretched over the question.
+- **A photo of your phone code can't be used to keep your paired phone out, or to pose as your Mac.** If you paired a phone with an earlier version, Settings asks you to make a new code.
+- Your phone only suggests requests you made yourself, never ones from a link.
+- **Clearer in 10 languages.** Every text was read again and about 500 were improved, above all the questions before a risky step, the privacy texts and Setup. Yes and no are easier to tell apart in Hindi and Italian.
+- The word on the Stop button also works when you say it, in all 11 languages.
+- **Give it a name of your own.** In Setup, turn on "Call it by name", type a name like Luna, and say "Hey Luna" to try it. If your Mac writes the name differently from how you spell it, Setup shows what it heard, and one click makes that count too. If it hears nothing, it says so. You can change the name later in Settings. It's off unless you turn it on, because the microphone stays on while it is.
+- A wake phrase of your own now needs its "Hey". Saying "Luna" to somebody else no longer starts LordMouse. Names in Japanese, Korean, Chinese and Hindi work too.
+- "Hey LordMouse" listens again after LordMouse restarts, if you had turned it on. Before, you had to turn it off and on.
+- The suggestions on your phone no longer include what an AI agent asked for.
+- Never presses anything in an app you blocked, even when the request starts with "open".
+- Text in apps and websites can no longer pose as your own words to the AI, and the AI can't type text one key at a time to skip the check on words you didn't say.
+- Asks before more keys that send or delete, at “Only when it matters” and “Before every step”: ⇧Return, ⌥Return and ⌃M (Return in Terminal) outside a search box, Delete outside a text box (it moves mail and files to the Trash), ⌘D (Don't Save), and ⌥⌘Delete (Delete Immediately). At “Before paying or sending” it asks only before the three that press Return.
+- A request from Claude Code or another agent, or from a link allowed to run without asking, is no longer taken as your own words. For such a link, LordMouse asks before typing its text or opening a website it names. For an agent, it asks before typing its text at “Only when it matters” and “Before every step”, and before opening a website it names at every setting but “Never, except paying”. Before remembering something for later it always asks.
+- With "Never, except paying, quitting and closing" and "Links can run requests without asking" both on, a `lordmouse://` link from anywhere, a web page included, could send or delete with no question. A link that runs without asking, saved workflows included, now asks as "Only when it matters" would. Your setting stays as it is, and everything else still follows it.
+- **Finishes what it starts.** It gets past what's in the way (cookie boxes, sign-in and newsletter boxes, an ad with a Skip button), waits for slow pages, looks further down long lists, and tries another way before giving up. It says no to cookies and notifications, never yes.
+- **Carries on.** Answer its question, or ask for the next thing, and it remembers what you asked in the last few minutes. "Use the Work profile always" is remembered for next time.
+- **Does more by itself**: hovers to find hidden buttons, drags to a spot, copies a picture of something, looks closer at small things, presses a key several times, scrolls one part of a window, and types with real keystrokes in web apps that need them.
+- **A pointer of its own.** It glides to what LordMouse is about to use, so you can follow along. Settings > General turns it off.
+- **New panel.** It stays open after a task with a box to reply, and shows a button for the next step when there is one. Settings > General turns that off.
+- **"How do I…" and "where is…" are shown, not done**: a ring and a numbered note with an arrow point at each step.
+- **LordMouse stays out of screenshots** and shared screens where macOS allows it. Settings can show it.
+- **Better conversations.** Talk any time, also while it works or speaks: "stop" stops it, even when misheard. It ignores its own voice and stray words, and stops listening after three requests it couldn't make out or if the microphone is unplugged. "That's all" or Esc ends a conversation; "stop" now only stops the task.
+- **Use your Claude plan** through Claude Code, with no API key. Settings and Setup have three steps: install, sign in, check. The sign-in is Claude Code's own, and LordMouse never sees it. If you set Claude Code up with your own API key, LordMouse says that requests are charged to it and counts them towards your monthly limit.
+- **Claude Opus 5.6** is the Claude model LordMouse uses with an API key, unless you pick another. It costs the same as Opus 5.5. Its price, and those of Sonnet 5.6 and Fable 5.1, are now counted right.
+- **11 more connections**: Hermes Agent, OpenClaw, Open WebUI, AnythingLLM, LiteLLM, vLLM, llama.cpp, LocalAI, Jan, Xinference and Hugging Face TGI.
+- **"On this Mac" goes by the server's real address.** Ollama or LM Studio on another computer is now shown as sending there.
+- "Open YouTube", "search YouTube for calm songs" and "search Google for…" go straight there. History is grouped by day.
+
+## 0.1.0 — first preview
+
+- Hold ⌃⌥Space to talk, or tap it to type. Esc stops.
+- Presses buttons, menu items, tabs and links in the app in front, in the background, without moving your pointer.
+- Joins steps with "then", for example "open Calculator then press six".
+- Scrolls to find controls that are out of view, then scrolls back.
+- Answers questions about what's on screen, like "what's the total?".
+- Says "done" only after it sees the app change.
+- Asks before sending, deleting, paying, quitting and similar. Never types into password fields, and asks before typing words you didn't say.
+- Guide Mode shows where things are without pressing them.
+- Works with Apple Intelligence and Apple's speech recognition on your Mac, with nothing you say or see sent anywhere.
+- **Choose your AI** in Settings: Claude, OpenAI, Gemini, OpenRouter, Ollama or any OpenAI-compatible server, with your own key, kept in the keychain. Plain commands still run on the Mac without it.
+- **Multi-step goals** with a cloud AI: it looks, acts, checks the result and carries on until the goal is done, for up to 30 steps. Risky steps ask first, whichever AI chose them.
+- **Talks back**: answers out loud if you like, and a hands-free conversation mode. Say "stop" or press Esc to end.
+- **Sees the screen** (optional, off by default): lets a cloud AI see the front window to use things apps don't name, and click by position. Pictures are never saved.
+- **Works with Claude Code** through `lordmouse-mcp`, off by default. LordMouse asks you before each new session.
+- Setup handles macOS 27.3's System & App Protection Override, where you choose which apps LordMouse may control.
+- **Control it from your phone** (off by default): scan a code on your Mac and use LordMouse Remote on iPhone or Android, from anywhere. Encrypted end to end, each phone approved on the Mac, and risky steps ask on the phone.
+- **AI agents**: one click connects Claude Code, Claude for Mac, Codex, Cursor, VS Code, Windsurf or OpenCode. Agents can look, do, wait for something, check status, stop and read their history. A `lordmouse` command for Terminal does the same.
+- **Workflows**: save steps as a workflow, from History or Settings, and run it by name, from Siri and Shortcuts, from a `lordmouse://` link, or on a schedule.
+- **More AIs**: Claude, OpenAI, Gemini, Grok, Mistral, DeepSeek, Groq, OpenRouter, Vercel AI Gateway, Ollama, LM Studio or any OpenAI-compatible server. Choose how hard it thinks, set a spending cap, and pick a backup AI.
+- **More control while it works**: pause, change the plan mid-task, queue the next request, and it pauses when you touch the mouse. Choose when it asks first, and which apps and sites are off limits. Password managers are off limits from the start.
+- **More ways to point**: "show numbers" labels every control so you can say "number 5". Ask about an area you drag out. Right-click, double-click, drag, copy and paste.
+- **Watch for something**: "tell me when the upload finishes" notifies you, and can say it out loud.
+- **"Hey LordMouse"** (off by default): say the wake phrase instead of holding a key.
+- **Screen memory** (off by default): search the text you've seen in your apps. It's kept on your Mac only, never from password fields or private windows, and deleted after the days you choose.
+- **History and memory**: see what it did, with the cost of cloud requests, and tell it things to remember.
+- Listens in your language, with a choice of voice and speed for answers. Change the shortcut, the bar's size and screen, show where it clicks, or show it in the Dock.
+- **In your language**: windows, menus and alerts in English, German, Spanish, French, Hindi, Italian, Japanese, Korean, Dutch, Brazilian Portuguese and Simplified Chinese. Step messages, results and built-in commands like "stop" and "open Safari" are still in English.
+- **Stray clicks can't say yes**: "Do it" stays off until the pointer moves, so a click meant for something under the bar can't approve a risky step.
+- **Updates itself**, if you say yes: it asks first, then checks once a day. It installs only versions signed by its developer.
+- Runs on **macOS 14 Sonoma or later, on Apple silicon and Intel**. Apple Intelligence needs Apple silicon and macOS 26; other Macs use a cloud AI, Ollama or LM Studio.
+- **Help LordMouse grow** (optional, off until you say yes): sends anonymous usage counts once a day. Settings shows exactly what's sent. Downloads, visits and usage are public at [lordmouse.com/stats](https://lordmouse.com/stats).

@@ -1,0 +1,16 @@
+{
+  "site": "https://lordmouse.com",
+  "repo": "https://github.com/ImmersiveMobileDesigns/lordmouse",
+  "download": "https://github.com/ImmersiveMobileDesigns/lordmouse/releases/latest/download/LordMouse.dmg",
+  "checked": "23 December 2026",
+  "privacy_updated": "30 December 2026",
+
+  "claude_plan": true,
+
+  "email_signup": "off",
+  "email_signup_address": "",
+  "feedback_form": "off",
+  "feedback_form_address": "",
+  "demo_video": "hidden",
+  "demo_video_file": ""
+}

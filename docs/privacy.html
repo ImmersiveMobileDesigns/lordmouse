@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy · LordMouse</title>
+<meta name="description" content="What LordMouse, its website and its phone apps keep, send and never see.">
+<link rel="icon" type="image/png" href="favicon.png">
+<style>
+:root{--ink:#221A2E;--ink2:#5B4E66;--paper:#FFFBF1;--line:#EDE3CC;--round:ui-rounded,"SF Pro Rounded",-apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif;--sans:-apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif;color-scheme:light dark}
+@media (prefers-color-scheme: dark){:root{--ink:#F6F0E4;--ink2:#C5B9CF;--paper:#17121C;--line:#362C40}}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 var(--sans)}
+main{max-width:720px;margin:0 auto;padding:32px 22px 64px}
+a{color:inherit}
+h1,h2{font-family:var(--round);letter-spacing:-.01em;line-height:1.15}
+h1{font-size:40px;margin:18px 0 6px}
+h2{font-size:23px;margin:36px 0 8px;padding-top:18px;border-top:1px solid var(--line)}
+.brand{display:inline-flex;align-items:center;gap:10px;font:700 19px var(--round);text-decoration:none}
+.brand img{width:32px;height:32px}
+.sub{color:var(--ink2);margin:0}
+li{margin:6px 0}
+</style>
+</head>
+<body>
+<main>
+<a class="brand" href="/"><img src="icon.png" alt="">LordMouse</a>
+<h1>Privacy</h1>
+<p class="sub">Updated 30 December 2026. This covers the LordMouse Mac app, the Windows preview, the phone remote at lordmouse.com/phone, the LordMouse iPhone and iPad app, and this website.</p>
+
+<p>The short version: LordMouse has no accounts and no ads, and doesn't track you. What you ask it stays on your Mac unless it uses a cloud AI. In the first version, 0.1.0 (build 8), everything else it might send is off until you turn it on, including the check for updates, phone control and AI agents.</p>
+<p>On a Mac that never had LordMouse, later versions start with these on: pictures of the whole screen for a cloud AI, telling it of past requests and new files that fit the task, your Claude plan as the AI, the wake phrase, phone control, AI agents, opening at login and the daily check for updates. They ask before paying, buying or sending, and before going to a web address you didn’t give. They follow links on pages, delete, close and quit without a question. Setup says so before you begin, and you can turn each one off in Settings. An update turns none of these on for those who already have LordMouse. LordMouse does read its responses out loud now, on every Mac, unless you turn that off under Settings &gt; General.</p>
+
+<p>What follows is in parts: the Mac app, <a href="#windows">the Windows preview</a>, phones, and this website. The Windows preview starts with more turned on.</p>
+
+<h2>The Mac app</h2>
+<ul>
+<li><b>Your requests.</b> With Apple Intelligence, everything is worked out on your Mac. If you pick a cloud AI in Settings, such as Claude or ChatGPT, LordMouse sends it your request, the app's name and window title, the names of the controls and the text in the window you're using, also text you would have to scroll to, through your own plan or with your own key. When a request is about your apps, or names one LordMouse can't find, the names of the apps on your Mac go too, except those you block. When it is about sound or music, so do the names of the apps making sound. If another app comes to the front meanwhile, it sends that app's name. It also sends your instructions, the notes you asked it to remember, and up to six of your requests from the last 15 minutes with how they ended, on which website, and the names of the files they made. No other AI is told of them. If you use screen memory and ask about something you saw, it sends the words that match. If you set a backup AI, it takes over when the first fails. It gets that request, and an earlier one if this goes on with it, what was done so far, what is in the window, pictures if they are on, and your instructions and notes. It doesn't get your other requests, past tasks or screen memory. Requests LordMouse can do by exact words, like “press Export”, are done on your Mac. Pictures of the screen are sent only while “Let it see the screen” is on. If “Read words in pictures” is on, or you pick a part of the screen, the words LordMouse reads there on your Mac are sent as text, without the picture. If you let the AI look up past tasks, older requests that look like yours go to it too. That provider's own privacy policy then applies. None of this comes to us.</li>
+<li><b>“Tell me when…”.</b> With exact words in quotes, or with Apple Intelligence ready, your Mac does the checking. Otherwise the AI you chose gets the words in that window, and what you are waiting for, whenever those words change: every few seconds at first, then about every 20 seconds if they keep changing. If you named a time, it also gets them about once a minute. This goes on until it happens, for four hours at the most.</li>
+<li><b>Kept on your Mac:</b> your history, your workflows, your instructions, the notes you ask it to remember, and screen memory if you turn it on. If you use a cloud AI, your instructions, notes, last few requests and matching screen memory go to it with your requests, as described above. You can delete any of it in Settings.</li>
+<li><b>Never read:</b> password fields, and the apps and sites you block, which include password managers from the start.</li>
+<li><b>Private browser windows.</b> If you ask for something in a private window, LordMouse reads that window like any other, and a cloud AI gets its text if you use one. Screen memory doesn't save private windows, going by the window's title. If it can't tell a browser's private windows from the others, it saves nothing from that browser.</li>
+<li><b>Live voice.</b> Off until you turn it on, and nothing is sent until you start it. While it runs, everything the microphone hears goes to OpenAI, also other people and a video in the room. So do the words in the window you use it in, or in another app it opens, when it looks and after every step. Pictures of that window go only if you turn those on, with password fields blacked out. It doesn't get your notes or earlier requests. A sign stays on screen the whole time. LordMouse saves no sound and nothing that was said. Your history lists the steps, without the words that were typed. OpenAI says it may keep what it receives for up to 30 days, to check for abuse.</li>
+<li><b>Listening with your own key.</b> Off until you pick OpenAI or Groq in Settings, under General. Then the sound of what you say while you hold the shortcut goes to that company, on your own key, with the language you speak. What you say without the shortcut isn't sent. Nor is anything you say while a task runs or while LordMouse waits for your yes or no. LordMouse keeps no recording. What the company keeps is up to its own terms.</li>
+<li><b>Voice.</b> Unless you use one of these two, speech is recognised on your Mac by macOS. It is never recorded. The microphone stays on while the wake phrase is on. Until it hears its name, everything is checked on your Mac, and never kept or sent. On a new Mac the wake phrase is on as soon as you turn on voice, and holding the shortcut starts a conversation, so the microphone stays on until you end it. What you say after the phrase is a request like any other. Your Mac keeps only the name you chose for it and, if you say yes to it in Setup, how your Mac spells that name.</li>
+<li><b>Updates.</b> On from the start on a Mac that never had LordMouse: once a day it asks GitHub whether there's a newer version. GitHub sees the connection, as any website does. Setup says so, and you can turn it off under Settings &gt; Privacy. If you had LordMouse before, it asks you once, and checks only if you say yes.</li>
+<li><b>Usage numbers.</b> Only if you say yes, once a day LordMouse sends us anonymous counts: a random ID made on your Mac, your LordMouse and macOS versions, your language, which kind of AI you chose, whether seeing the screen, speaking, AI agents and Guide Mode are on, and how many days you've been sharing. It also sends how many requests there were, how many were spoken, came from your phone or an AI agent, went to a cloud AI or were only shown to you, how they went, how often LordMouse asked first and you said no, and how many conversations you started. Our server adds your country, worked out from the connection, and doesn't keep the address. It never sends your requests, names, anything on screen, which apps you use, or your key or model. The counts are kept for about 400 days and shown publicly at <a href="/stats">lordmouse.com/stats</a>. Turning sharing off deletes the ID and the counts on your Mac.</li>
+<li><b>AI agents and Terminal.</b> Only while “Let AI agents use LordMouse” is on. They connect only from your own Mac, and LordMouse asks you before each new session. After that it asks as you chose in Settings. On a new Mac that is before paying, buying or sending, and before opening a website; it deletes, closes, quits and types an agent's words without a question. An agent can see the names and text in the window it asks about, which app is in front, and the names of your other open apps, except those you block. It gets a picture only if “Let it see the screen” is on. It never sees password fields, the apps and sites you block, your screen memory, or what you asked LordMouse yourself. An app you connected with the Connect button has a key of its own, so it can read what it asked before, and no other agent's requests. Without a key, an agent only sees what it asked since it connected. The key is in that app's own settings, so other software on your Mac could read it there. What an agent reads goes to the AI behind it.</li>
+</ul>
+
+<h2 id="windows">The Windows preview</h2>
+<ul>
+<li><b>On from the start.</b> On a new PC, voice, pictures of the screen for your AI, updates, and the connections for AI agents and phones are on. Each can be turned off in Settings. LordMouse asks only before paying, unless you choose more under Settings &gt; Safety. Requests from your phone, and live voice, ask before anything risky.</li>
+<li><b>Your requests.</b> Plain commands, like “press Save”, are worked out on your PC. If you use an AI on the internet, with your Claude or ChatGPT plan or your own key, LordMouse sends it: your request; the app's name and window title; the names of the controls and the text in that window, also text you would have to scroll to, and words LordMouse reads in pictures there; the title of what is playing or paused; the names of new files the task makes; and what it remembers for you, which is your notes and earlier tasks that fit. When a request is about your apps, or names one LordMouse can't find, the names of those on your PC go too. If you choose a second AI for when the first one fails, that one gets the same.</li>
+<li><b>Pictures of the screen.</b> On from the start: with every request it works on, and again after its steps, that AI also gets a picture of the whole screen the app is on, with everything else you can see there. Blacked out are password fields in the app being used, the password managers LordMouse knows, and the apps and sites you block. You can turn pictures off under Settings &gt; Privacy. That provider's own privacy policy applies to all it gets. LordMouse sends none of this to us.</li>
+<li><b>An AI on your own PC.</b> With a model that runs on your PC, in Ollama or a similar server, none of this leaves it. A gateway or an agent on your PC may pass it on to the AI it uses.</li>
+<li><b>Voice.</b> Speech is worked out on your PC and not saved. When you press Download, LordMouse gets its speech model from Hugging Face. Until then the recognizer built into Windows listens, also on your PC. Once the model is there, the microphone stays on to hear “Hey LordMouse”, until you turn that off. Three things send sound away, and all three are off unless you turn them on. Listening with your own key: OpenAI or Groq gets the sound of what you say with the shortcut held. Windows online speech: Microsoft gets the sound of what you say. Live voice: OpenAI gets everything the microphone hears while it is on, and the words in the window you use it in, or in another app it opens, and pictures of that window only if you turn those on.</li>
+<li><b>Kept on your PC only:</b> your history, your tasks, the things you ask it to remember, your workflows, and screen memory if you turn it on. Your AI gets notes and earlier tasks as described above, but never screen memory. Your keys are kept in Windows Credential Manager. You can delete any of it in Settings.</li>
+<li><b>Never read:</b> password fields, and the apps and sites you block. The best-known password managers are blocked from the start. If yours isn't in the list under Settings &gt; Apps &amp; sites, add it. Blocked sites are recognised in Chrome, Edge, Firefox, Brave, Opera, Vivaldi, Arc and Thorium. Screen memory also skips private browser windows, but if you ask for something in one, LordMouse reads that window like any other.</li>
+<li><b>Updates.</b> Once a day LordMouse asks GitHub whether there's a newer version, and installs it by itself when you aren't using it. You can turn this off under Settings &gt; Updates.</li>
+<li><b>Usage numbers.</b> None. The Windows preview doesn't count anything for us.</li>
+<li><b>AI agents.</b> Each new session needs your yes on the PC first. An agent you let in can read the windows of your apps, except those you block, and gets pictures of the screen if it asks for them, while those are on. What it reads goes to the AI that agent uses. It can also send, delete and close things without a question, unless you choose more under Settings &gt; Safety.</li>
+<li><b>Phones.</b> Each new phone needs your yes on the PC first. To be ready for one, LordMouse stays connected to the relay at lordmouse.com, described below, also before you pair a phone. Turning off “Control from your phone” under Settings &gt; Privacy ends that.</li>
+</ul>
+
+<h2>Controlling your Mac or PC from your phone</h2>
+<ul>
+<li>On a new PC with Windows, and on a Mac that never had LordMouse, this is on from the start, as said above. To be ready for a phone, LordMouse then stays connected to the relay at lordmouse.com, also before you pair one. Turning off “Control from your phone” in Settings ends that. What follows is the same for both.</li>
+<li>Only while “Control from your phone” is on. You approve each phone on your Mac.</li>
+<li>Your phone and Mac connect through a relay at lordmouse.com, run on Cloudflare. Everything they send each other is encrypted end to end with keys that only they have, so neither we nor Cloudflare can read your requests or what your Mac sends back. The relay keeps no messages.</li>
+<li>To deliver the connection, Cloudflare handles your devices' IP addresses, as any website host does. We don't store them.</li>
+<li>If you tap the mic on the phone page, your phone's browser turns your speech into words. Depending on the browser, it may send the sound to a company such as Google or Apple for that. We never get the sound. The words go in the box, and to your Mac only when you send them.</li>
+<li>You approve each phone on your Mac, and can remove it, or make a new code, at any time.</li>
+<li>Whatever you chose for your Mac, anything risky your phone asks for needs a yes first, on the phone or the Mac.</li>
+<li>Your phone can ask for anything you could ask at your Mac, answer LordMouse's questions, and stop a task, also one you started at the Mac. Someone who can unlock your phone can do that too, so remove a lost phone.</li>
+<li>It sees what LordMouse is doing and in which app, the last results and answers, each question with the words it's about to type or send, and up to six suggestions made of your workflows and requests from your history.</li>
+</ul>
+
+<h2>The iPhone and iPad app</h2>
+<ul>
+<li>No account, no analytics, no tracking, and no ads.</li>
+<li>The camera is used only to scan the pairing code on your Mac. No pictures are kept.</li>
+<li>The pairing and the phone's private key are kept in the Keychain on your phone, and never leave it.</li>
+<li>The demo works entirely on your phone.</li>
+<li>If you turn on sharing analytics with app developers in your iPhone's settings, Apple may share crash reports with us.</li>
+</ul>
+
+<h2>This website</h2>
+<ul>
+<li>No cookies and no tracking.</li>
+<li>For the public numbers at <a href="/stats">/stats</a>, we count visits per day: the page, the site that linked to it, and the country, which Cloudflare works out from the connection. IP addresses and browser details are never stored, and browsers that ask not to be tracked aren't counted.</li>
+<li>The site is hosted on GitHub Pages behind Cloudflare, which see connections as any host does.</li>
+</ul>
+
+<h2>Children</h2>
+<p>LordMouse isn't aimed at children and collects nothing about anyone.</p>
+
+<h2>Changes and questions</h2>
+<p>The Mac app, the relay and this website are open source, so you can check what is said about them in <a href="https://github.com/ImmersiveMobileDesigns/lordmouse">the code</a>. The Windows preview's code isn't public yet. If this page changes, the date at the top changes too. For questions, <a href="https://github.com/ImmersiveMobileDesigns/lordmouse/issues">open an issue on GitHub</a>.</p>
+<p>LordMouse is made by Immersive Mobile Designs Private Limited.</p>
+</main>
+</body>
+</html>

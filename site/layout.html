@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>{{title}}</title>
+<meta name="description" content="{{description}}">
+{{robots}}<link rel="canonical" href="{{url}}">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="LordMouse">
+<meta property="og:title" content="{{title}}">
+<meta property="og:description" content="{{description}}">
+<meta property="og:url" content="{{url}}">
+<meta property="og:image" content="{{site}}/social.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The LordMouse icon, a mouse pointer drawn as a mouse with a crown, beside the words Tell your Mac what to do.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#FFD24F" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#4A3009" media="(prefers-color-scheme: dark)">
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="/assets/site.css">
+<script src="/assets/site.js" defer></script>
+<script src="/assets/count.js" defer></script>
+{{scripts}}</head>
+<body class="{{kind}}">
+<a class="skip" href="#main">Skip to the page</a>
+<div class="top">
+<header class="wrap bar">
+  <a class="brand" href="/" data-nav><img src="/assets/img/icon-96.webp" width="40" height="40" alt="">LordMouse</a>
+  <nav class="links" aria-label="Main">
+    <a href="/features/" data-nav>Features</a>
+    <a href="/compare/" data-nav>Compare</a>
+    <a href="/help/" data-nav>Help</a>
+    <a href="/blog/" data-nav>Blog</a>
+    <a href="/stats">Stats</a>
+  </nav>
+  <a class="btn small" href="/download/" data-nav>Download</a>
+  <details class="menu">
+    <summary>Menu</summary>
+    <nav aria-label="Menu">
+      <a href="/features/" data-nav>Features</a>
+      <a href="/compare/" data-nav>Compare</a>
+      <a href="/help/" data-nav>Help</a>
+      <a href="/blog/" data-nav>Blog</a>
+      <a href="/changelog/" data-nav>Changelog</a>
+      <a href="/stats">Stats</a>
+      <a href="{{repo}}">GitHub</a>
+    </nav>
+  </details>
+</header>
+{{top}}
+</div>
+<main id="main" tabindex="-1">
+{{main}}
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <nav aria-label="Everything on this site">
+      <div><b>LordMouse</b><a href="/features/">Features</a><a href="/download/">Download</a><a href="/compare/">How it compares</a><a href="/changelog/">Changelog</a></div>
+      <div><b>Help</b><a href="/help/">Questions and fixes</a><a href="{{repo}}/issues">Report a problem</a><a href="/phone/">Phone remote</a><a href="/privacy/">Privacy</a></div>
+      <div><b>More</b><a href="/blog/">Blog</a><a href="/press/">Press kit</a><a href="/stats">Public numbers</a><a href="{{repo}}">Source code</a></div>
+    </nav>
+    <p>LordMouse is free and open source under the <a href="{{repo}}/blob/main/LICENSE">MIT licence</a>, made by <a href="https://imobiledesigns.com">Immersive Mobile Designs</a>. © 2026. Mac, macOS, iPhone and Apple Intelligence are trademarks of Apple Inc.</p>
+  </div>
+</footer>
+</body>
+</html>

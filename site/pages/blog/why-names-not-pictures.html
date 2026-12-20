@@ -1,0 +1,31 @@
+title: Why LordMouse reads names, not pictures
+description: Most AIs that use a computer look at a picture of the screen. LordMouse reads the names of the buttons. What that buys you, and what it costs.
+kind: blog
+draft: yes
+---
+<div class="wrap title">
+  <span class="draft">Draft, not published yet</span>
+  <h1>Why LordMouse reads names, not pictures</h1>
+  <p class="lead">By Immersive Mobile Designs</p>
+  {{mouse asleep}}
+</div>
+<!--main-->
+<section><div class="wrap prose">
+  <p class="big">Ask an AI to use your computer and it will usually take a picture of the screen, work out where the button is, and click that spot. LordMouse does something older and plainer. It asks the app what its buttons are called.</p>
+  <p>Mac apps already have an answer ready. For years, macOS has let screen readers ask an app for its controls, so that someone who can’t see the screen can hear “Add to Basket, button”. LordMouse uses the same list. When you say “put it in my basket”, it reads the names in the window, picks the one that fits, and tells the app to press it.</p>
+
+  <h2>What that buys you</h2>
+  <p><b>Your pointer stays where it is.</b> A press goes to the button itself, not to a spot on the screen. You can keep your hand on the mouse while it works.</p>
+  <p><b>Less to send.</b> The list of names is short enough for the small AI built into recent Macs. One that runs in the cloud can work from words alone too. On a new Mac it also gets pictures of the screen, and you can turn those off.</p>
+  <p><b>It can say no.</b> The AI has to pick from controls that exist, or say that none of them fit. It can’t make up a button.</p>
+  <p><b>It can check.</b> LordMouse reads the names before and after. If nothing changed, it won’t tell you it’s done.</p>
+
+  <h2>What it costs</h2>
+  <p><b>Some things have no name.</b> A game, a drawing or a map often tells macOS nothing about what’s inside it. LordMouse can’t use those by name. If you let it see the screen, it reads the words in a picture of the window on your Mac, and a cloud AI can look at a picture too. On a new Mac that’s on from the start.</p>
+  <p><b>Some names are poor.</b> Not every app labels every button well. A person looking at the icon would do better.</p>
+  <p><b>It still misses.</b> We wrote 80 requests in roundabout wording and ran them with Apple Intelligence, on an M4 Pro with macOS 27.3. The first time, it got 67 right. We’ve used them to improve it since, and now it gets 71, the same in three runs. That counts all 11 requests that were impossible in that window, where the right answer was to refuse. Expect a few more misses with wording it hasn’t seen. In an earlier run that got 69, 7 of the 11 misses chose the wrong button and the other 4 chose nothing.</p>
+
+  <h2>So it asks</h2>
+  <p>One wrong press in a music app is a shrug. In your email, it isn’t. That’s why the rules about asking first are ordinary code and not a job for the AI. If a step pays or sends, LordMouse stops and shows you what it’s about to press. If you choose “Only when it matters”, it does the same before it deletes, closes or quits something. No answer within a minute means no.</p>
+  <p>The 80 requests are <a href="{{repo}}/blob/main/bench/commands.json">in the code</a>, as sets B and C. If you find a kind of request it handles badly, <a href="{{repo}}/issues/new?template=wrong-action.yml">tell us what you said</a>. We’d like a harder test.</p>
+</div></section>

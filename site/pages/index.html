@@ -1,0 +1,190 @@
+title: LordMouse: tell your Mac what to do
+description: Say it or type it, and LordMouse presses the right button in the app you're using. A free, open-source Mac app. Works with Apple Intelligence, Claude and other AIs, or with exact words and no AI at all.
+kind: home
+---
+<div class="wrap hero">
+  <div class="words">
+    <h1>Tell your Mac what to do.</h1>
+    <p class="lead">Say it or type it. LordMouse finds the right button in the app you’re using, presses it without moving your pointer, and checks that it worked.</p>
+    <div class="acts">
+      <a class="btn" href="{{download}}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v12M6 11l6 6 6-6M5 20.5h14"/></svg>Download for Mac</a>
+      <a class="btn plain" href="/features/">See what it can do</a>
+    </div>
+    <p class="fine" data-after-download aria-live="polite">Free, with no account. macOS 14 or later. <a href="/download/">What your Mac needs</a></p>
+  </div>
+  {{mouse}}
+</div>
+<!--main-->
+<div class="dock"><div class="wrap">
+  <div class="ask" hidden>
+    <form action="#" autocomplete="off">
+      <img src="/assets/img/icon-96.webp" width="30" height="30" alt="">
+      <label class="sr" for="request">Tell this page what to do</label>
+      <input id="request" type="text" placeholder="Type a request" enterkeyhint="go" autocapitalize="off" spellcheck="false">
+      <button class="btn" type="submit">Go</button>
+      <button class="x" type="button" aria-label="Put the bar back">×</button>
+    </form>
+    <div class="said" role="status"></div>
+    <div class="chips" role="group" aria-label="Things to try">
+      <button type="button">show numbers</button>
+      <button type="button" data-theme-chip>turn on dark mode</button>
+      <button type="button">where is the changelog</button>
+      <button type="button">press Delete All</button>
+    </div>
+    <p class="note">This is a small copy that works on this page, by exact words and without an AI. Nothing you type here is sent. The app works like this in your Mac apps, by voice too.</p>
+  </div>
+</div></div>
+
+<!--if demo_video-->
+<section class="tight"><div class="wrap video">
+  <!-- DEMO VIDEO: "demo_video" and "demo_video_file" in settings.json. "hidden" leaves this out, "off" shows an empty, marked place, "on" plays assets/<file>. The recording needs captions. -->
+  <!--when demo_video off--><p class="slot offnote">A short video goes here. It isn’t recorded yet.</p><!--/when-->
+  <!--when demo_video on--><video controls preload="metadata" playsinline src="/assets/{{demo_video_file}}" aria-label="A short video of LordMouse at work"></video><!--/when-->
+</div></section>
+<!--end demo_video-->
+
+<section>
+  <div class="wrap">
+    <h2>It reads names, not pictures.</h2>
+    <p>Mac apps tell macOS what their buttons are called, so that screen readers can say them out loud. LordMouse reads those same names. It doesn’t need to look at your screen. A cloud AI gets pictures of it too, unless you turn that off.</p>
+    <div class="xray" role="group" aria-label="Example: a shop page, and the list of names LordMouse reads from it">
+      <div class="shop" role="img" aria-label="A shop page with a camera for 79 pounds, three colours, and an Add to Basket button with a ring around it.">
+        <div class="strip"><span>shop.example</span>Basket</div>
+        <div class="goods">
+          <svg viewBox="0 0 200 170" aria-hidden="true"><rect x="6" y="30" width="188" height="132" rx="26" fill="#6FA8F5"/><path d="M6 118h188v18a26 26 0 0 1-26 26H32a26 26 0 0 1-26-26Z" fill="#4C86D8"/><rect x="26" y="14" width="52" height="24" rx="9" fill="#4C86D8"/><circle cx="100" cy="94" r="50" fill="#ECE8F2"/><circle cx="100" cy="94" r="37" fill="#221A2E"/><circle cx="100" cy="94" r="20" fill="#3C3150"/><circle cx="88" cy="81" r="8" fill="#fff"/><rect x="148" y="46" width="28" height="17" rx="6" fill="#FFF6DD"/></svg>
+          <div><b>Instant Camera</b><p>£79</p><span class="sw blue on"></span><span class="sw pink"></span><span class="sw yellow"></span><br><span class="buy">Add to Basket</span></div>
+        </div>
+      </div>
+      <div class="names">
+        <h3>What LordMouse reads</h3>
+        <ul>
+          <li><span>Link</span>Basket</li>
+          <li><span>Text</span>Instant Camera</li>
+          <li><span>Text</span>£79</li>
+          <li><span>Choice</span>Blue, selected</li>
+          <li><span>Choice</span>Pink</li>
+          <li><span>Choice</span>Yellow</li>
+          <li class="hit"><span>Button</span>Add to Basket</li>
+        </ul>
+      </div>
+    </div>
+    <ol class="three">
+      <li><h3>You ask</h3><p>“Put it in my basket.” Hold <kbd>⌃</kbd> <kbd>⌥</kbd> <kbd>Space</kbd> and say it, or tap those keys and type it.</p></li>
+      <li><h3>It picks a name</h3><p>An exact name needs no AI. For looser wording like this, the AI you choose picks from the list, or says that nothing on it fits.</p></li>
+      <li><h3>It checks</h3><p>LordMouse says it worked only after it sees the app change. If nothing fits, it tells you so and presses nothing.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="night">
+  <div class="wrap">
+    <h2>Things you can say.</h2>
+    <p>Some need no AI at all. Others need one that understands loose wording, or one that can plan. The app tells you when a request needs more than you’ve set up. You can ask in <a href="/features/#languages">any of 11 languages</a>.</p>
+    <ul class="says">
+      <li><q>open Calculator then press six</q><span>Does both, one after the other.</span><em>No AI</em></li>
+      <li><q>show numbers</q><span>Puts a number on every control, so you can say “number 5”.</span><em>No AI</em></li>
+      <li><q>search YouTube for calm songs</q><span>Goes straight to the results.</span><em>No AI</em></li>
+      <li class="any"><q>put this in the middle</q><span>Finds and presses Align Centre.</span><em>Apple Intelligence or another AI</em></li>
+      <li class="any"><q>what’s the total?</q><span>Reads the window and tells you, out loud if you like.</span><em>Apple Intelligence or another AI</em></li>
+      <li class="any"><q>tell me when the upload finishes</q><span>Keeps an eye on that app and sends you a notification.</span><em>Apple Intelligence or another AI</em></li>
+      <li class="big"><q>find a flight to Rome next Friday and show me the cheapest</q><span>Looks, acts, checks and carries on, step by step.</span><em>A cloud AI, or a bigger model you run</em></li>
+    </ul>
+  </div>
+</section>
+
+<section id="ai">
+  <div class="wrap">
+    <h2>You choose who does the thinking.</h2>
+    <p>And so you choose what leaves your Mac. You can change your mind in Settings at any time.</p>
+    <div class="scrolls"><table class="stack">
+      <thead><tr><th scope="col">Your choice</th><th scope="col">Good for</th><th scope="col">What leaves your Mac</th><th scope="col">What you need</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Exact words only</th><td>“press Send”, “open Safari”, scrolling, typing and shortcuts</td><td>Nothing</td><td>Nothing more</td></tr>
+        <tr><th scope="row">Apple Intelligence</th><td>Your own wording, one step at a time, and questions about the window</td><td>Nothing</td><td>Apple silicon, macOS 26 or later, and Apple Intelligence turned on</td></tr>
+        <tr><th scope="row">A model on your Mac</th><td>Longer goals, if the model is good at them</td><td>Nothing, as long as it runs on this Mac</td><td>Ollama, LM Studio or a similar server, and a model that can use tools</td></tr>
+        <tr><th scope="row">A cloud AI</th><td>Longer goals with many steps</td><td>What you asked, the app’s name, the names and text in its window, and your notes, instructions and last few requests. Pictures of your screen, unless you turn that off. Never password fields</td><td>Your own key for Claude, OpenAI, Gemini or <a href="/features/#ai">another service</a>, which you pay directly. Or your ChatGPT plan, through Codex<!--if claude_plan-->, or your Claude plan, through Claude Code<!--end claude_plan--></td></tr>
+      </tbody>
+    </table></div>
+  </div>
+</section>
+
+<section class="night">
+  <div class="wrap first">
+    <div>
+      <h2>It asks before paying or sending.</h2>
+      <ul class="ticks">
+        <li>Paying, buying, sending, posting and calling ask you first, in all 11 languages it speaks and whichever AI chose the step. So does going to a web address you didn’t give.</li>
+        <li>On a new Mac, deleting, closing and quitting don’t ask. Choose “Only when it matters” in Settings, and they do, and so does typing words you didn’t say. If you had LordMouse before, <a href="/features/#asks">your setting stays</a>.</li>
+        <li>Fixed rules decide what’s risky. The AI never does.</li>
+        <li>Whatever you choose, it asks before paying, and never reads or fills in password fields.</li>
+        <li>It stays out of password managers from the start, and out of any app or website you add.</li>
+      </ul>
+    </div>
+    <div>
+      <div class="panel" role="img" aria-label="The LordMouse panel over Mail. It asks: Press Send? In Mail. This may be hard to undo. No answer in a minute means no. The buttons are Don’t do it and Do it.">
+        <div class="who"><img src="/assets/img/icon-96.webp" width="44" height="44" alt=""><span>Mail<small>Needs your OK</small></span></div>
+        <p class="q">Press Send?</p>
+        <p class="dim">In Mail. This may be hard to undo.</p>
+        <div class="row"><span>No answer in a minute means no.</span><b>Don’t do it</b><b>Do it</b></div>
+      </div>
+      <div class="toy" hidden>
+        <span class="drafts">3 old drafts: “Untitled”, “Untitled 2”, “asdf”</span>
+        <p>Click this yourself and it just happens. Ask the bar to “press Delete All” and it checks with you first, as the app does if you choose “Only when it matters”.</p>
+        <button class="btn small" type="button">Delete All</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap score">
+    <div>
+      <h2>71 right out of 80.</h2>
+      <p class="intro">We gave it 80 requests in roundabout wording, like “put this in the middle”. It got 71 right in each of three runs, with Apple Intelligence on an M4 Pro with macOS 27.3. The first time it saw them, it got 67. We’ve used them to improve it since, so expect a few more misses with wording it hasn’t seen. That’s why you can have it ask before anything hard to undo.</p>
+      <div class="facts">
+        <div><b>0.4 s</b><span>about, to choose a button</span></div>
+        <div><b>30 of 30</b><span>actions on a test shop page in Chrome, checked against the page</span></div>
+      </div>
+      <p class="intro">We haven’t measured cloud AIs yet. The <a href="{{repo}}/blob/main/bench/commands.json">80 requests are public</a> (sets B and C), so you can run them yourself. There’s also a list of <a href="/features/#limits">what it can’t do yet</a>.</p>
+    </div>
+    <div class="field" role="img" aria-label="80 small pointers. 71 are filled in and point the right way. 9 are empty and point the wrong way.">{{dots 71 9}}</div>
+  </div>
+</section>
+
+<section class="tight">
+  <div class="wrap">
+    <h2>There when you want it.</h2>
+    <ul class="offs">
+      <li><h3><a href="/features/#phone">Use it from your phone</a></h3><p>Scan a code and ask from your iPhone or Android phone, from anywhere, encrypted end to end.</p></li>
+      <li><h3><a href="/features/#agents">Let AI agents use your apps</a></h3><p>One click connects Claude Code, Codex, Cursor and others. You approve each session.</p></li>
+      <li><h3><a href="/features/#hands-free">Say “Hey LordMouse”</a></h3><p>Start with a wake phrase in place of the keys. The microphone stays on for it. Until it hears its name, nothing is kept or sent.</p></li>
+      <li><h3><a href="/features/#memory">Search what you’ve seen</a></h3><p>Find that recipe from Sunday by its words. They’re kept on your Mac, for as long as you choose.</p></li>
+    </ul>
+  </div>
+</section>
+
+<!--if email_signup-->
+<section class="tight"><div class="wrap">
+  <!-- EMAIL SIGN-UP: "email_signup" in settings.json. "off" shows it greyed out, "hidden" leaves it out, "on" needs an address to send to. -->
+  <form class="slot" id="email-signup" method="post" action="{{email_signup_address}}">
+    <h2>Hear about new versions</h2>
+    <p class="dim">An email when a new version is out. Nothing else, and you can stop at any time.</p>
+    <!--when email_signup off--><p class="offnote">Not switched on yet. For now, choose Watch, then Releases, <a href="{{repo}}">on GitHub</a>.</p><!--/when-->
+    <fieldset {{email_signup_state}}><legend class="sr">Email sign-up</legend>
+      <label>Your email<input type="email" name="email" autocomplete="email" required></label>
+      <button class="btn small" type="submit">Sign up</button>
+    </fieldset>
+  </form>
+</div></section>
+<!--end email_signup-->
+
+<section class="end">
+  <div class="wrap">
+    <div>
+      <h2>Give your mouse the day off.</h2>
+      <p class="lead">Free and open source, for macOS 14 or later.</p>
+      <div class="acts"><a class="btn" href="{{download}}">Download for Mac</a><a class="btn plain" href="/download/">How to install it</a></div>
+    </div>
+    {{mouse asleep}}
+  </div>
+</section>

@@ -1,0 +1,294 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "NSAppleEventsUsageDescription" : {
+      "comment" : "Shown when macOS asks to let LordMouse log out, restart or shut down.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wenn du darum bittest, sieht LordMouse nach, ob Musik oder Spotify pausiert ist, und spielt weiter. Auf deine Bitte meldet es dich auch ab, startet den Mac neu oder schaltet ihn aus."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "When you ask for it, LordMouse sees whether Music or Spotify is paused and plays on, and logs out, restarts or shuts down the Mac."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cuando lo pides, LordMouse comprueba si Música o Spotify está en pausa y sigue reproduciendo, y cierra la sesión, reinicia o apaga el Mac."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Quand vous le demandez, LordMouse vérifie si Musique ou Spotify est en pause et reprend la lecture, et ferme la session, redémarre ou éteint le Mac."
+          }
+        },
+        "hi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "जब आप कहते हैं, तब LordMouse देखता है कि Music या Spotify रुका हुआ है या नहीं और उसे आगे चलाता है, और Mac से लॉग आउट करता है, उसे रीस्टार्ट या बंद करता है।"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Quando lo chiedi, LordMouse controlla se Musica o Spotify è in pausa e riprende la riproduzione, e chiude la sessione, riavvia o spegne il Mac."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "LordMouseは、頼まれたときに、ミュージックやSpotifyが一時停止中かどうかを確認して再生を続けます。また、頼まれたときにMacのログアウト、再起動、システム終了を行います。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "LordMouse는 요청을 받으면 음악이나 Spotify가 일시 정지되어 있는지 확인해 이어서 재생하고, Mac에서 로그아웃하거나 Mac을 재시동 또는 종료합니다."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Als je dat vraagt, kijkt LordMouse of Muziek of Spotify is gepauzeerd en speelt het verder af. Ook logt het uit, herstart het de Mac of zet het hem uit als je dat vraagt."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Quando você pede, o LordMouse vê se o Música ou o Spotify está pausado e continua a reprodução, e encerra a sessão, reinicia ou desliga o Mac."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "当你提出要求时，LordMouse 会查看“音乐”或 Spotify 是否已暂停并继续播放，并退出登录、重新启动或关闭 Mac。"
+          }
+        }
+      }
+    },
+    "NSAudioCaptureUsageDescription" : {
+      "comment" : "Shown when macOS asks to let LordMouse take an app’s sound away, to mute it.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nur um eine einzelne App stumm zu schalten, wenn du darum bittest: macOS lässt LordMouse den Ton dieser App von den Lautsprechern wegnehmen. Er wird sofort verworfen und nie aufgenommen oder gesendet."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Only for muting a single app when you ask for it: macOS lets LordMouse take that app’s sound away from the speakers. It is thrown away at once, never recorded or sent."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Solo para silenciar una app concreta cuando lo pides: macOS permite que LordMouse quite de los altavoces el sonido de esa app. Se descarta al momento, y nunca se graba ni se envía."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Uniquement pour couper le son d’une seule app quand vous le demandez : macOS laisse LordMouse retirer le son de cette app des haut-parleurs. Il est jeté aussitôt, jamais enregistré ni envoyé."
+          }
+        },
+        "hi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "सिर्फ़ किसी एक ऐप को म्यूट करने के लिए, जब आप कहते हैं: macOS LordMouse को उस ऐप की आवाज़ स्पीकर से हटाने देता है। वह तुरंत मिटा दी जाती है, कभी रिकॉर्ड नहीं की जाती और न कहीं भेजी जाती है।"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Solo per disattivare l’audio di una singola app quando lo chiedi: macOS permette a LordMouse di togliere il suono di quell’app dagli altoparlanti. Viene eliminato subito, mai registrato né inviato."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "頼まれたときに、1つのAppだけを消音するためにのみ使います。macOSの機能で、LordMouseがそのAppの音をスピーカーから外します。音はすぐに破棄され、録音も送信もされません。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "요청을 받았을 때 앱 하나만 소리를 끄는 데만 사용합니다. macOS를 통해 LordMouse가 그 앱의 소리를 스피커에서 빼냅니다. 소리는 바로 버려지며 녹음되거나 전송되지 않습니다."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Alleen om het geluid van één app uit te zetten als je dat vraagt: macOS laat LordMouse het geluid van die app bij de luidsprekers weghalen. Het wordt meteen weggegooid, nooit opgenomen of verstuurd."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Só para silenciar um único app quando você pede: o macOS deixa o LordMouse tirar o som desse app dos alto-falantes. Ele é descartado na hora, nunca gravado nem enviado."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "仅在你要求将某个 App 静音时使用：macOS 允许 LordMouse 把该 App 的声音从扬声器中移走。声音会立即丢弃，绝不会录制或发送。"
+          }
+        }
+      }
+    },
+    "NSMicrophoneUsageDescription" : {
+      "comment" : "Shown when macOS asks to let LordMouse use the microphone.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "LordMouse hört zu, solange du das Tastenkürzel gedrückt hältst, in einem Gespräch, bis du es beendest, und auf deine Aktivierungsphrase, solange sie eingeschaltet ist. Dieser Mac wandelt den Ton in Text um und nimmt ihn nie auf. Der Ton geht nur dann an einen KI-Anbieter, wenn du die Live-Stimme startest oder das Zuhören mit deinem eigenen Schlüssel wählst. Die Worte werden danach behandelt wie etwas, das du getippt hast."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "LordMouse listens while you hold the shortcut, in a conversation until you end it, and for your wake phrase while that is on. This Mac turns the sound into text and never records it. The sound goes to an AI company only if you start live voice, or choose to listen with your own key. The words are then handled like something you typed."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "LordMouse escucha mientras mantienes pulsado el atajo, en una conversación hasta que la terminas, y espera tu frase de activación mientras esté activada. Este Mac convierte el sonido en texto y nunca lo graba. El sonido solo llega a una empresa de IA si inicias la voz en directo o eliges escuchar con tu propia clave. Después, las palabras se tratan como algo que hubieras escrito."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "LordMouse écoute pendant que vous maintenez le raccourci, dans une conversation jusqu’à ce que vous y mettiez fin, et guette votre phrase d’activation tant qu’elle est activée. Ce Mac convertit le son en texte et ne l’enregistre jamais. Le son n’est transmis à une société d’IA que si vous démarrez la voix en direct ou choisissez l’écoute avec votre propre clé. Les mots sont ensuite traités comme si vous les aviez tapés."
+          }
+        },
+        "hi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "LordMouse तब सुनता है जब आप शॉर्टकट दबाए रखते हैं, बातचीत में तब तक जब तक आप उसे ख़त्म न करें, और जब तक वेक फ़्रेज़ चालू है, उसे भी सुनता है। यह Mac आवाज़ को टेक्स्ट में बदलता है और उसे कभी रिकॉर्ड नहीं करता। आवाज़ किसी AI कंपनी को तभी जाती है जब आप लाइव आवाज़ शुरू करें या अपनी कुंजी से सुनना चुनें। उसके बाद आपके शब्दों के साथ वैसा ही होता है जैसा आपके टाइप किए शब्दों के साथ।"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "LordMouse ascolta mentre tieni premuta la scorciatoia, in una conversazione finché non la termini, e attende la tua frase di attivazione finché è attiva. Questo Mac trasforma il suono in testo e non lo registra mai. Il suono arriva a un’azienda di IA solo se avvii la voce dal vivo o scegli l’ascolto con la tua chiave. Le parole vengono poi trattate come se le avessi scritte."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "LordMouseは、ショートカットを長押ししている間と、会話を終了するまでの間は話した内容を、起動フレーズがオンの間はそのフレーズを聞き取ります。音声はこのMac上でテキストに変換され、録音されることはありません。音声がAI企業に送られるのは、ライブ音声を開始した場合か、自分のキーでの聞き取りを選んだ場合だけです。変換された言葉は、入力した言葉と同じように扱われます。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "LordMouse는 단축키를 길게 누르고 있는 동안과 대화를 종료할 때까지는 말하는 내용을 듣고, 호출어가 켜져 있는 동안에는 호출어를 듣습니다. 이 Mac은 소리를 텍스트로 변환하며 녹음하지 않습니다. 소리는 실시간 음성을 시작하거나 자신의 키로 듣기를 선택한 경우에만 AI 회사로 전송됩니다. 변환된 말은 직접 입력한 글과 똑같이 처리됩니다."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "LordMouse luistert terwijl je de toetscombinatie ingedrukt houdt, in een gesprek tot je het beëindigt, en naar je activeringszin zolang die aanstaat. Deze Mac zet het geluid om in tekst en neemt het nooit op. Het geluid gaat alleen naar een AI-bedrijf als je live spraak start of kiest voor luisteren met je eigen sleutel. De woorden worden daarna behandeld als iets wat je hebt getypt."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "O LordMouse ouve enquanto você mantém o atalho pressionado, em uma conversa até você encerrá-la, e espera sua frase de ativação enquanto ela estiver ativada. Este Mac converte o som em texto e nunca o grava. O som só vai para uma empresa de IA se você iniciar a voz ao vivo ou escolher ouvir com sua própria chave. As palavras são então tratadas como algo que você digitou."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "按住快捷键时、对话结束之前，LordMouse会聆听你说的话；唤醒词处于打开状态时，它会聆听唤醒词。这台Mac会将声音转换为文字，绝不会录音。只有在你开始实时语音，或选择用自己的密钥来聆听时，声音才会发送给AI公司。转换后的文字会像你输入的内容一样处理。"
+          }
+        }
+      }
+    },
+    "NSSpeechRecognitionUsageDescription" : {
+      "comment" : "Shown when macOS asks to let LordMouse use speech recognition.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sprache wird auf diesem Mac in Text umgewandelt."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Speech is turned into text on this Mac."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "La voz se convierte en texto en este Mac."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "La parole est convertie en texte sur ce Mac."
+          }
+        },
+        "hi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "बोली गई बातें इसी Mac पर टेक्स्ट में बदली जाती हैं।"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "La voce viene trasformata in testo su questo Mac."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "音声はこのMac上でテキストに変換されます。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "음성은 이 Mac에서 텍스트로 변환됩니다."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Spraak wordt op deze Mac omgezet in tekst."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A fala é convertida em texto neste Mac."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "语音在这台Mac上转换为文字。"
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.0"
+}

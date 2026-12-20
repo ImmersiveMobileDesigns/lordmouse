@@ -1,0 +1,105 @@
+title: Download LordMouse for Mac
+description: Download LordMouse, install it in four steps, allow it on macOS 27.3 or earlier, turn on voice, and see what works on your Mac.
+kind: download
+---
+<div class="wrap title">
+  <h1>Get LordMouse</h1>
+  <p class="lead">Free, with no account. Signed by its developer and notarized by Apple.</p>
+  <div class="acts"><a class="btn" href="{{download}}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v12M6 11l6 6 6-6M5 20.5h14"/></svg>Download for Mac</a></div>
+  <p class="fine" data-after-download aria-live="polite">For macOS 14 or later, on Apple silicon and Intel. <a href="#needs">What works on your Mac</a></p>
+  <p class="fine"><b>Already have LordMouse?</b> Download it again. This version asks before risky buttons in every language it speaks, not only in English. Both are called 0.1.0, so your copy can’t find it by itself. Your settings stay.</p>
+  {{mouse}}
+</div>
+<!--main-->
+<section id="install"><div class="wrap">
+  <h2>Four steps</h2>
+  <p>The first thing works before macOS asks you for anything.</p>
+  <ol class="steps">
+    <li><h3>Drag it into Applications</h3><p>Open the file you downloaded. Its window shows LordMouse, an arrow and your Applications folder. Drag LordMouse along the arrow. Do this first: macOS ties permissions to where an app is. If you <a href="/help/#move">open it too soon</a>, one click in Setup moves it for you.</p></li>
+    <li><h3>Open it and click Try It</h3><p>Open LordMouse from Applications. Setup starts with “open Calculator” already typed. One click and Calculator opens. This needs no permission, no AI and no internet.</p></li>
+    <li><h3>Allow it to press buttons</h3><p>LordMouse opens the right page of System Settings and lists the clicks. The clicks for <a href="#macos-27-3">macOS 27.3 and later</a> and for <a href="#macos-14">earlier versions</a> are below. Then it presses 7 in Calculator, to show you that it works.</p></li>
+    <li><h3>Pick an AI and turn on voice, or don’t</h3><p><!--if claude_plan-->On a new Mac, Setup starts with your Claude plan picked. <!--end claude_plan-->Pick any AI you like. Apple Intelligence keeps everything on your Mac, if yours has it. “Exact words only” works right away, and you can add an AI later. Last, Setup shows your shortcut to try. <a href="#voice">Voice</a> is one button, and you can always type instead.</p></li>
+  </ol>
+</div></section>
+
+<section class="night" id="macos-27-3"><div class="wrap clicks">
+  <div>
+    <h2>Allow it on macOS 27.3 and later</h2>
+    <p>Here you choose which apps LordMouse may use, one by one. macOS doesn’t ask by itself, so you add LordMouse to the list.</p>
+    <ol class="do">
+      <li>In Setup, click <b>Open System Settings</b>. It opens Privacy &amp; Security at <b>System &amp; App Protection Override</b>.</li>
+      <li>Click <b>+</b> and choose <b>LordMouse</b>.</li>
+      <li>Click <b>Choose Apps</b> and pick <b>Calculator</b>, plus any app you want help with.</li>
+      <li>Use Touch ID or your Mac password.</li>
+    </ol>
+    <p>macOS warns you about full control. You don’t need <b>Override System Protections</b>.</p>
+    <p>Setup waits beside System Settings and moves on by itself. To add more apps later, go back to the same page.</p>
+    <p>Does your Mac show other words? <a href="{{repo}}/issues">Tell us</a>, and we’ll fix this page.</p>
+  </div>
+  <figure>
+    <picture><source srcset="/assets/img/setup-allow-dark.webp" media="(prefers-color-scheme: dark)"><img src="/assets/img/setup-allow-light.webp" width="1160" height="1320" loading="lazy" alt="LordMouse Setup, step 2, Permissions. It lists three clicks: click + and choose LordMouse, click Choose Apps and pick Calculator, and use Touch ID or your Mac password."></picture>
+    <figcaption>The same clicks, in LordMouse’s own Setup.</figcaption>
+  </figure>
+</div></section>
+
+<section id="macos-14"><div class="wrap clicks">
+  <div>
+    <h2>Allow it on macOS 14 to 27.2</h2>
+    <p>This is the Accessibility permission. It covers every app, but you can still tell LordMouse which apps and websites to stay out of.</p>
+    <ol class="do">
+      <li>In Setup, click <b>Open System Settings</b>.</li>
+      <li>Turn on <b>LordMouse</b> in the list.</li>
+      <li>Use Touch ID or your Mac password.</li>
+    </ol>
+    <p>On every version, Setup then shows a <b>Try It</b> button for “press 7”. You get a green tick only when Calculator really shows a 7. If the press fails, Setup says why and what to do.</p>
+    <p>No tick? See <a href="/help/#permission">the permission is on, but nothing happens</a>.</p>
+  </div>
+  <figure>
+    <picture><source srcset="/assets/img/setup-press-dark.webp" media="(prefers-color-scheme: dark)"><img src="/assets/img/setup-press-light.webp" width="1160" height="1320" loading="lazy" alt="LordMouse Setup after a test press. It says: Pressed 7 in Calculator, with a green tick."></picture>
+    <figcaption>The tick appears after a real press.</figcaption>
+  </figure>
+</div></section>
+
+<section class="night" id="voice"><div class="wrap clicks">
+  <div>
+    <h2>Turn on voice, if you want it</h2>
+    <p>Setup’s last step shows your shortcut. Tap the keys together to type, or hold them to talk. If macOS uses the same keys, Setup says so, and you can choose others.</p>
+    <ol class="do">
+      <li>Click <b>Turn On Voice</b>.</li>
+      <li>Say yes when macOS asks about the microphone.</li>
+      <li>Wait for Apple’s speech files, if your Mac doesn’t have them yet. Setup shows how far it is.</li>
+    </ol>
+    <p>On macOS 14 and 15, macOS also asks about speech recognition and says that speech is sent to Apple. LordMouse only uses the kind that runs on your Mac, so yours isn’t. The speech files come with Dictation there. If they’re missing, Setup opens the right settings.</p>
+    <p>Once voice is on, LordMouse also listens for “Hey LordMouse”, or for <a href="/features/#name">a name of your own</a>. The microphone then stays on. The same step can turn that off.</p>
+    <p>Not now? Skip it. If you hold the keys while voice is off, the bar says so. You can turn it on there, or type.</p>
+    <p>LordMouse opens when you log in. The same step can turn that off.</p>
+  </div>
+  <figure>
+    <picture><source srcset="/assets/img/setup-voice-dark.webp" media="(prefers-color-scheme: dark)"><img src="/assets/img/setup-voice-light.webp" width="1160" height="1320" loading="lazy" alt="LordMouse Setup, step 4, Voice. It shows the keys Control, Option and Space, a Turn On Voice button, and a switch to open LordMouse when you log in, which is off."></picture>
+    <figcaption>The last step of Setup.</figcaption>
+  </figure>
+</div></section>
+
+<section id="needs"><div class="wrap">
+  <h2>What works on your Mac</h2>
+  <p>To check yours, choose About This Mac from the Apple menu.</p>
+  <div class="scrolls"><table class="stack">
+    <thead><tr><th scope="col">Your Mac</th><th scope="col">With no AI</th><th scope="col">AI on the Mac</th><th scope="col">Cloud AI</th><th scope="col">Have we tried it?</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Apple silicon, macOS 26 or later</th><td>Yes</td><td>Apple Intelligence, once it’s turned on. Or Ollama, LM Studio and similar</td><td>Yes, with your key</td><td>Yes, on macOS 27.3</td></tr>
+      <tr><th scope="row">Apple silicon, macOS 14 or 15</th><td>Yes</td><td>Ollama, LM Studio and similar</td><td>Yes, with your key</td><td>Not on a real Mac yet</td></tr>
+      <tr><th scope="row">Intel, macOS 14 or later</th><td>Yes</td><td>Ollama, LM Studio and similar, if your Mac can run them</td><td>Yes, with your key</td><td>Only the Intel version on an Apple silicon Mac</td></tr>
+    </tbody>
+  </table></div>
+  <p>If you have an older Mac and something doesn’t work, <a href="{{repo}}/issues">please say so</a>. You’d be the first to tell us.</p>
+</div></section>
+
+<section class="tight"><div class="wrap">
+  <h2>Later on</h2>
+  <ul class="offs">
+    <li><h3>Updates</h3><p>On a new Mac it checks once a day from the start and offers new versions. If you had LordMouse before, it asks you once whether it may. It installs only versions signed by its developer. You can turn the check off in Settings, or choose Check for Updates from its menu.</p></li>
+    <li><h3>Taking it off your Mac</h3><p>Quit LordMouse and drag it to the Trash. <a href="/help/#remove">The help page</a> says what stays behind and how to delete that too.</p></li>
+    <li><h3>Building it yourself</h3><p>All the code is <a href="{{repo}}#build-from-source">on GitHub</a>. You need Xcode 26 or later.</p></li>
+    <li><h3>Every version</h3><p>All releases and their notes are on the <a href="{{repo}}/releases">releases page</a>.</p></li>
+  </ul>
+</div></section>

@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDevelopmentRegion</key>
+	<string>en</string>
+	<key>CFBundleDisplayName</key>
+	<string>LordMouse</string>
+	<key>CFBundleExecutable</key>
+	<string>LordMouse</string>
+	<key>CFBundleIconFile</key>
+	<string>LordMouse</string>
+	<key>CFBundleIconName</key>
+	<string>LordMouse</string>
+	<key>CFBundleIdentifier</key>
+	<string>app.lordmouse.mac</string>
+	<key>CFBundleLocalizations</key>
+	<array>
+		<string>en</string>
+		<string>de</string>
+		<string>es</string>
+		<string>fr</string>
+		<string>hi</string>
+		<string>it</string>
+		<string>ja</string>
+		<string>ko</string>
+		<string>nl</string>
+		<string>pt-BR</string>
+		<string>zh-Hans</string>
+	</array>
+	<key>CFBundleName</key>
+	<string>LordMouse</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>CFBundleShortVersionString</key>
+	<string>0.1.0</string>
+	<key>CFBundleURLTypes</key>
+	<array>
+		<dict>
+			<key>CFBundleURLName</key>
+			<string>app.lordmouse.mac</string>
+			<key>CFBundleURLSchemes</key>
+			<array>
+				<string>lordmouse</string>
+			</array>
+		</dict>
+	</array>
+	<key>CFBundleVersion</key>
+	<string>9</string>
+	<key>LSApplicationCategoryType</key>
+	<string>public.app-category.productivity</string>
+	<key>LSMinimumSystemVersion</key>
+	<string>14.0</string>
+	<key>LSUIElement</key>
+	<true/>
+	<key>NSHighResolutionCapable</key>
+	<true/>
+	<key>NSHumanReadableCopyright</key>
+	<string>© 2026 The LordMouse contributors. MIT License.</string>
+	<key>NSAppleEventsUsageDescription</key>
+	<string>When you ask for it, LordMouse sees whether Music or Spotify is paused and plays on, and logs out, restarts or shuts down the Mac.</string>
+	<key>NSAudioCaptureUsageDescription</key>
+	<string>Only for muting a single app when you ask for it: macOS lets LordMouse take that app’s sound away from the speakers. It is thrown away at once, never recorded or sent.</string>
+	<key>NSMicrophoneUsageDescription</key>
+	<string>LordMouse listens while you hold the shortcut, in a conversation until you end it, and for your wake phrase while that is on. This Mac turns the sound into text and never records it. The sound goes to an AI company only if you start live voice, or choose to listen with your own key. The words are then handled like something you typed.</string>
+	<key>NSSpeechRecognitionUsageDescription</key>
+	<string>Speech is turned into text on this Mac.</string>
+</dict>
+</plist>

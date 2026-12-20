@@ -1,0 +1,22 @@
+name: Something else is broken
+description: Setup, the shortcut, voice, the menu, or a crash
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you did, what you expected, and what happened instead.
+    validations:
+      required: true
+  - type: input
+    id: mac
+    attributes:
+      label: Mac and macOS version
+      placeholder: MacBook Pro M4, macOS 26.2
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: LordMouse version
+      description: Menu bar > About LordMouse
