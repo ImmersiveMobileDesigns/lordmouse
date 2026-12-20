@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy · LordMouse</title>
+<meta name="description" content="What LordMouse, its website and its phone apps keep, send and never see.">
+<link rel="icon" type="image/png" href="favicon.png">
+<style>
+:root{--ink:#221A2E;--ink2:#5B4E66;--paper:#FFFBF1;--line:#EDE3CC;--round:ui-rounded,"SF Pro Rounded",-apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif;--sans:-apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif;color-scheme:light dark}
+@media (prefers-color-scheme: dark){:root{--ink:#F6F0E4;--ink2:#C5B9CF;--paper:#17121C;--line:#362C40}}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 var(--sans)}
+main{max-width:720px;margin:0 auto;padding:32px 22px 64px}
+a{color:inherit}
+h1,h2{font-family:var(--round);letter-spacing:-.01em;line-height:1.15}
+h1{font-size:40px;margin:18px 0 6px}
+h2{font-size:23px;margin:36px 0 8px;padding-top:18px;border-top:1px solid var(--line)}
+.brand{display:inline-flex;align-items:center;gap:10px;font:700 19px var(--round);text-decoration:none}
+.brand img{width:32px;height:32px}
+.sub{color:var(--ink2);margin:0}
+li{margin:6px 0}
+</style>
+</head>
+<body>
+<main>
+<a class="brand" href="/"><img src="icon.png" alt="">LordMouse</a>
+<h1>Privacy</h1>
+<p class="sub">Updated 21 December 2026. This covers the LordMouse Mac app, the phone remote at lordmouse.com/phone, the LordMouse iPhone and iPad app, and this website.</p>
+
+<p>The short version: LordMouse has no accounts and no ads, and doesn't track you. What you ask it stays on your Mac unless you choose a cloud AI. Everything it might ever send is off until you turn it on, except a daily check for updates, which you can turn off.</p>
+
+<h2>The Mac app</h2>
+<ul>
+<li><b>Your requests.</b> With Apple Intelligence, everything is worked out on your Mac. If you pick a cloud AI in Settings, such as Claude or ChatGPT, LordMouse sends it your request, the names of the controls on screen and text from the window you're using, with your own key. Pictures of the screen are sent only if you turn on “Let it see the screen”. That provider's own privacy policy then applies. LordMouse never sends anything to us.</li>
+<li><b>Kept on your Mac only:</b> your history, the things you ask it to remember, your workflows, and screen memory if you turn it on. You can delete any of it in Settings.</li>
+<li><b>Never read:</b> password fields and password managers, private browser windows, and the sites and apps you block.</li>
+<li><b>Voice.</b> Speech is recognised on your Mac by macOS and never recorded. The wake phrase is off unless you turn it on.</li>
+<li><b>Updates.</b> Once a day LordMouse asks GitHub whether there's a newer version. You can turn this off under Settings &gt; Privacy.</li>
+<li><b>Usage numbers.</b> Only if you say yes, once a day LordMouse sends anonymous counts, such as how many requests worked, with your LordMouse and macOS versions, your language and which options are on. They're tied to a random ID made on your Mac, never your requests, names or anything on screen. They're kept for about 400 days and shown publicly at <a href="/stats">lordmouse.com/stats</a>. Turning sharing off deletes the ID and the counts on your Mac.</li>
+<li><b>AI agents and Terminal.</b> Off unless you turn them on. They work only on your Mac, and LordMouse asks you before each new session.</li>
+</ul>
+
+<h2>Controlling your Mac from your phone</h2>
+<ul>
+<li>Off unless you turn on “Control from your phone” on your Mac.</li>
+<li>Your phone and Mac connect through a relay at lordmouse.com, run on Cloudflare. Everything they send each other is encrypted end to end with keys that only they have, so neither we nor Cloudflare can read your requests or what your Mac sends back. The relay keeps no messages.</li>
+<li>To deliver the connection, Cloudflare handles your devices' IP addresses, as any website host does. We don't store them.</li>
+<li>You approve each phone on your Mac, and can remove it, or make a new code, at any time.</li>
+</ul>
+
+<h2>The iPhone and iPad app</h2>
+<ul>
+<li>No account, no analytics, no tracking, and no ads.</li>
+<li>The camera is used only to scan the pairing code on your Mac. No pictures are kept.</li>
+<li>The pairing and the phone's private key are kept in the Keychain on your phone, and never leave it.</li>
+<li>The demo works entirely on your phone.</li>
+<li>If you turn on sharing analytics with app developers in your iPhone's settings, Apple may share crash reports with us.</li>
+</ul>
+
+<h2>This website</h2>
+<ul>
+<li>No cookies and no tracking.</li>
+<li>For the public numbers at <a href="/stats">/stats</a>, we count visits per day: the page, the site that linked to it, and the country, which Cloudflare works out from the connection. IP addresses and browser details are never stored, and browsers that ask not to be tracked aren't counted.</li>
+<li>The site is hosted on GitHub Pages behind Cloudflare, which see connections as any host does.</li>
+</ul>
+
+<h2>Children</h2>
+<p>LordMouse isn't aimed at children and collects nothing about anyone.</p>
+
+<h2>Changes and questions</h2>
+<p>LordMouse is open source, so you can check all of this in <a href="https://github.com/ImmersiveMobileDesigns/lordmouse">its code</a>. If this page changes, the date at the top changes too. For questions, <a href="https://github.com/ImmersiveMobileDesigns/lordmouse/issues">open an issue on GitHub</a>.</p>
+<p>LordMouse is made by Immersive Mobile Designs Private Limited.</p>
+</main>
+</body>
+</html>

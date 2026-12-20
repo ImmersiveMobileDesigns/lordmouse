@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src wss://lordmouse.com ws://127.0.0.1:* ws://localhost:*; manifest-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#FFFBF1" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#17121C" media="(prefers-color-scheme: dark)">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="LordMouse">
+<title>LordMouse Remote</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="../favicon.png">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="stylesheet" href="phone.css">
+</head>
+<body>
+<main>
+  <header>
+    <img src="../icon.png" alt="" width="40" height="40">
+    <div>
+      <h1>LordMouse</h1>
+      <p id="where">Not paired yet</p>
+    </div>
+    <span id="dot" class="dot" role="img" aria-label="Offline"></span>
+  </header>
+
+  <section id="pair" hidden>
+    <h2>Pair with your Mac</h2>
+    <ol>
+      <li>On your Mac, open LordMouse Settings, then Connections.</li>
+      <li>Turn on “Control from your phone”.</li>
+      <li>Scan the code with this phone’s camera.</li>
+    </ol>
+    <p id="pairnote" class="small"></p>
+  </section>
+
+  <section id="wait" hidden>
+    <h2>Check your Mac</h2>
+    <p>LordMouse is asking whether this phone may control it. If your Mac shows <b id="check" class="code">····</b>, click <b>Allow</b> there.</p>
+  </section>
+
+  <section id="remote" hidden>
+    <form id="ask" autocomplete="off">
+      <label for="request" class="sr">What should happen on your Mac?</label>
+      <textarea id="request" rows="2" placeholder="What should happen on your Mac?" enterkeyhint="send"></textarea>
+      <button type="submit" id="go">Go</button>
+    </form>
+    <p class="tip">Tip: tap your keyboard’s mic to speak.</p>
+
+    <div id="status" class="card" hidden>
+      <p id="app" class="small"></p>
+      <p id="now"></p>
+      <ul id="lines"></ul>
+      <button id="stop" class="quiet" hidden>Stop</button>
+    </div>
+
+    <div id="question" class="card ask" hidden>
+      <p id="qtext"></p>
+      <pre id="qdetail" hidden></pre>
+      <div class="row">
+        <button id="no" class="quiet">Don’t do it</button>
+        <button id="yes">Do it</button>
+      </div>
+    </div>
+
+    <div class="chips" id="chips"></div>
+  </section>
+
+  <section id="offline" class="card" hidden>
+    <p><b>Your Mac isn’t reachable.</b> Make sure it’s awake, LordMouse is open, and “Control from your phone” is on.</p>
+  </section>
+
+  <footer>
+    <p>End-to-end encrypted: only your Mac and this phone can read what you send. <a href="https://github.com/ImmersiveMobileDesigns/lordmouse/blob/main/relay/README.md">How it works</a> · <button id="forget" class="link">Unpair this phone</button></p>
+  </footer>
+</main>
+<script src="app.js"></script>
+</body>
+</html>

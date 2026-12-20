@@ -1,0 +1,35 @@
+name: It did the wrong thing
+description: LordMouse pressed the wrong control, did nothing, or said something odd
+labels: ["wrong action"]
+body:
+  - type: input
+    id: app
+    attributes:
+      label: Which app were you in?
+      placeholder: Safari, on an online shop
+    validations:
+      required: true
+  - type: input
+    id: said
+    attributes:
+      label: Exactly what you said or typed
+      placeholder: put it in my basket
+    validations:
+      required: true
+  - type: textarea
+    id: happened
+    attributes:
+      label: What LordMouse did
+      description: Copy the message it showed if you can.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+      placeholder: Press Add to Basket
+  - type: input
+    id: mac
+    attributes:
+      label: Mac and macOS version
+      placeholder: MacBook Air M3, macOS 26.2

@@ -1,0 +1,2036 @@
+{
+ "screens": {
+  "mail": [
+   [
+    "Button",
+    "New Message"
+   ],
+   [
+    "Button",
+    "Reply"
+   ],
+   [
+    "Button",
+    "Reply All"
+   ],
+   [
+    "Button",
+    "Forward"
+   ],
+   [
+    "Button",
+    "Archive"
+   ],
+   [
+    "Button",
+    "Delete"
+   ],
+   [
+    "Button",
+    "Move to Junk"
+   ],
+   [
+    "Button",
+    "Flag"
+   ],
+   [
+    "SearchField",
+    "Search"
+   ],
+   [
+    "TextField",
+    "To"
+   ],
+   [
+    "TextField",
+    "Cc"
+   ],
+   [
+    "TextField",
+    "Subject"
+   ],
+   [
+    "TextArea",
+    "Message body"
+   ],
+   [
+    "Button",
+    "Send"
+   ],
+   [
+    "Button",
+    "Attach File"
+   ],
+   [
+    "Button",
+    "Format"
+   ],
+   [
+    "Row",
+    "Dana Li, Quarterly budget, 9:41"
+   ],
+   [
+    "Row",
+    "Sam Ortiz, Lunch Friday?, 8:12"
+   ],
+   [
+    "Row",
+    "GitHub, [repo] New release, Yesterday"
+   ],
+   [
+    "Row",
+    "Priya N, Contract draft v3, Monday"
+   ]
+  ],
+  "shop": [
+   [
+    "Link",
+    "Home"
+   ],
+   [
+    "Link",
+    "Deals"
+   ],
+   [
+    "Link",
+    "Help"
+   ],
+   [
+    "SearchField",
+    "Search products"
+   ],
+   [
+    "Button",
+    "Search"
+   ],
+   [
+    "Link",
+    "Sign in"
+   ],
+   [
+    "Link",
+    "Cart, 2 items"
+   ],
+   [
+    "Button",
+    "Pink"
+   ],
+   [
+    "Button",
+    "Blue"
+   ],
+   [
+    "Button",
+    "White"
+   ],
+   [
+    "PopUpButton",
+    "Quantity"
+   ],
+   [
+    "Button",
+    "Add to cart"
+   ],
+   [
+    "Button",
+    "Buy now"
+   ],
+   [
+    "Button",
+    "Add to wishlist"
+   ],
+   [
+    "Link",
+    "Reviews (1)"
+   ],
+   [
+    "Link",
+    "Specifications"
+   ],
+   [
+    "Link",
+    "Delivery and returns"
+   ],
+   [
+    "Button",
+    "Compare"
+   ],
+   [
+    "Button",
+    "Share"
+   ],
+   [
+    "TextField",
+    "Postcode"
+   ],
+   [
+    "Button",
+    "Check delivery"
+   ]
+  ],
+  "code": [
+   [
+    "Link",
+    "Code"
+   ],
+   [
+    "Link",
+    "Issues 24"
+   ],
+   [
+    "Link",
+    "Pull requests 7"
+   ],
+   [
+    "Link",
+    "Actions"
+   ],
+   [
+    "Link",
+    "Settings"
+   ],
+   [
+    "Button",
+    "Star"
+   ],
+   [
+    "Button",
+    "Fork"
+   ],
+   [
+    "Button",
+    "Watch"
+   ],
+   [
+    "Button",
+    "main branch"
+   ],
+   [
+    "TextField",
+    "Go to file"
+   ],
+   [
+    "Button",
+    "Add file"
+   ],
+   [
+    "Button",
+    "Code, clone or download"
+   ],
+   [
+    "Link",
+    "README.md"
+   ],
+   [
+    "Link",
+    "LICENSE"
+   ],
+   [
+    "Link",
+    "src"
+   ],
+   [
+    "Link",
+    "package.json"
+   ],
+   [
+    "Link",
+    "Releases 12"
+   ],
+   [
+    "Link",
+    "Contributors 31"
+   ],
+   [
+    "Button",
+    "Merge pull request"
+   ],
+   [
+    "Button",
+    "Close pull request"
+   ],
+   [
+    "TextArea",
+    "Add a comment"
+   ],
+   [
+    "Button",
+    "Comment"
+   ],
+   [
+    "Button",
+    "Approve"
+   ]
+  ],
+  "chat": [
+   [
+    "SearchField",
+    "Search messages"
+   ],
+   [
+    "Button",
+    "New chat"
+   ],
+   [
+    "Row",
+    "Family, Mum: dinner at 7?"
+   ],
+   [
+    "Row",
+    "Alex Chen, see you there"
+   ],
+   [
+    "Row",
+    "Design team, 4 new messages"
+   ],
+   [
+    "Row",
+    "Bank alerts, Your statement is ready"
+   ],
+   [
+    "TextArea",
+    "Type a message"
+   ],
+   [
+    "Button",
+    "Send"
+   ],
+   [
+    "Button",
+    "Emoji"
+   ],
+   [
+    "Button",
+    "Attach photo"
+   ],
+   [
+    "Button",
+    "Record voice message"
+   ],
+   [
+    "Button",
+    "Start audio call"
+   ],
+   [
+    "Button",
+    "Start video call"
+   ],
+   [
+    "Button",
+    "Mute notifications"
+   ],
+   [
+    "Button",
+    "Block contact"
+   ],
+   [
+    "Button",
+    "Chat info"
+   ]
+  ],
+  "cal": [
+   [
+    "Button",
+    "Today"
+   ],
+   [
+    "Button",
+    "Previous week"
+   ],
+   [
+    "Button",
+    "Next week"
+   ],
+   [
+    "RadioButton",
+    "Day"
+   ],
+   [
+    "RadioButton",
+    "Week"
+   ],
+   [
+    "RadioButton",
+    "Month"
+   ],
+   [
+    "RadioButton",
+    "Year"
+   ],
+   [
+    "Button",
+    "New Event"
+   ],
+   [
+    "SearchField",
+    "Search events"
+   ],
+   [
+    "CheckBox",
+    "Work calendar"
+   ],
+   [
+    "CheckBox",
+    "Personal calendar"
+   ],
+   [
+    "CheckBox",
+    "Birthdays"
+   ],
+   [
+    "Button",
+    "Stand-up, Mon 9:30"
+   ],
+   [
+    "Button",
+    "Dentist, Tue 14:00"
+   ],
+   [
+    "Button",
+    "Flight to Lisbon, Fri 7:10"
+   ],
+   [
+    "Button",
+    "Add calendar"
+   ],
+   [
+    "Button",
+    "Invitations"
+   ]
+  ],
+  "music": [
+   [
+    "Button",
+    "Play"
+   ],
+   [
+    "Button",
+    "Next track"
+   ],
+   [
+    "Button",
+    "Previous track"
+   ],
+   [
+    "CheckBox",
+    "Shuffle"
+   ],
+   [
+    "CheckBox",
+    "Repeat"
+   ],
+   [
+    "Slider",
+    "Volume"
+   ],
+   [
+    "SearchField",
+    "Search"
+   ],
+   [
+    "Row",
+    "Listen Now"
+   ],
+   [
+    "Row",
+    "Radio"
+   ],
+   [
+    "Row",
+    "Recently Added"
+   ],
+   [
+    "Row",
+    "Artists"
+   ],
+   [
+    "Row",
+    "Albums"
+   ],
+   [
+    "Row",
+    "Songs"
+   ],
+   [
+    "Button",
+    "Lyrics"
+   ],
+   [
+    "Button",
+    "Add to Library"
+   ],
+   [
+    "Button",
+    "Love"
+   ],
+   [
+    "Button",
+    "AirPlay"
+   ],
+   [
+    "Button",
+    "Up Next queue"
+   ]
+  ],
+  "fly": [
+   [
+    "RadioButton",
+    "Return"
+   ],
+   [
+    "RadioButton",
+    "One way"
+   ],
+   [
+    "TextField",
+    "From"
+   ],
+   [
+    "TextField",
+    "To"
+   ],
+   [
+    "TextField",
+    "Departure date"
+   ],
+   [
+    "TextField",
+    "Return date"
+   ],
+   [
+    "PopUpButton",
+    "Passengers, 1 adult"
+   ],
+   [
+    "PopUpButton",
+    "Cabin, Economy"
+   ],
+   [
+    "CheckBox",
+    "Direct flights only"
+   ],
+   [
+    "Button",
+    "Search flights"
+   ],
+   [
+    "Link",
+    "Manage booking"
+   ],
+   [
+    "Link",
+    "Check in"
+   ],
+   [
+    "Link",
+    "Flight status"
+   ],
+   [
+    "Link",
+    "Baggage allowance"
+   ],
+   [
+    "Link",
+    "Contact us"
+   ],
+   [
+    "Button",
+    "Change currency"
+   ]
+  ],
+  "files": [
+   [
+    "Button",
+    "Back"
+   ],
+   [
+    "Button",
+    "Forward"
+   ],
+   [
+    "Button",
+    "Icon view"
+   ],
+   [
+    "Button",
+    "List view"
+   ],
+   [
+    "Button",
+    "Sort by"
+   ],
+   [
+    "Button",
+    "Share"
+   ],
+   [
+    "Button",
+    "Edit tags"
+   ],
+   [
+    "Button",
+    "New Folder"
+   ],
+   [
+    "Button",
+    "Move to Trash"
+   ],
+   [
+    "SearchField",
+    "Search"
+   ],
+   [
+    "Row",
+    "Recents"
+   ],
+   [
+    "Row",
+    "Applications"
+   ],
+   [
+    "Row",
+    "Desktop"
+   ],
+   [
+    "Row",
+    "Documents"
+   ],
+   [
+    "Row",
+    "Downloads"
+   ],
+   [
+    "Row",
+    "Invoice March.pdf"
+   ],
+   [
+    "Row",
+    "Holiday photos"
+   ],
+   [
+    "Row",
+    "Notes.txt"
+   ],
+   [
+    "Row",
+    "budget.xlsx"
+   ]
+  ],
+  "S": [
+   [
+    "Button",
+    "Wi-Fi"
+   ],
+   [
+    "Button",
+    "Bluetooth"
+   ],
+   [
+    "Button",
+    "Network"
+   ],
+   [
+    "Button",
+    "VPN"
+   ],
+   [
+    "Button",
+    "Battery"
+   ],
+   [
+    "Button",
+    "General"
+   ],
+   [
+    "Button",
+    "Accessibility"
+   ],
+   [
+    "Button",
+    "Appearance"
+   ],
+   [
+    "Button",
+    "Desktop & Dock"
+   ],
+   [
+    "Button",
+    "Displays"
+   ],
+   [
+    "Button",
+    "Menu Bar"
+   ],
+   [
+    "Button",
+    "Siri"
+   ],
+   [
+    "Button",
+    "Spotlight"
+   ],
+   [
+    "Button",
+    "Wallpaper"
+   ],
+   [
+    "Button",
+    "Notifications"
+   ],
+   [
+    "Button",
+    "Sound"
+   ],
+   [
+    "Button",
+    "Focus"
+   ],
+   [
+    "Button",
+    "Screen Time"
+   ],
+   [
+    "Button",
+    "Lock Screen"
+   ],
+   [
+    "Button",
+    "Privacy & Security"
+   ],
+   [
+    "Button",
+    "Touch ID & Password"
+   ],
+   [
+    "Button",
+    "Users & Groups"
+   ],
+   [
+    "Button",
+    "Internet Accounts"
+   ],
+   [
+    "Button",
+    "Keyboard"
+   ],
+   [
+    "Button",
+    "Trackpad"
+   ],
+   [
+    "Button",
+    "Printers & Scanners"
+   ],
+   [
+    "Button",
+    "About"
+   ],
+   [
+    "Button",
+    "Software Update"
+   ],
+   [
+    "Button",
+    "Storage"
+   ],
+   [
+    "Button",
+    "AirDrop & Continuity"
+   ],
+   [
+    "Button",
+    "AutoFill & Passwords"
+   ],
+   [
+    "Button",
+    "Date & Time"
+   ],
+   [
+    "Button",
+    "Language & Region"
+   ],
+   [
+    "Button",
+    "Login Items & Extensions"
+   ],
+   [
+    "Button",
+    "Sharing"
+   ],
+   [
+    "Button",
+    "Startup Disk"
+   ],
+   [
+    "Button",
+    "Time Machine"
+   ],
+   [
+    "SearchField",
+    "Search"
+   ]
+  ],
+  "C": [
+   [
+    "Button",
+    "Delete"
+   ],
+   [
+    "Button",
+    "All Clear"
+   ],
+   [
+    "Button",
+    "Per cent"
+   ],
+   [
+    "Button",
+    "Divide"
+   ],
+   [
+    "Button",
+    "7"
+   ],
+   [
+    "Button",
+    "8"
+   ],
+   [
+    "Button",
+    "9"
+   ],
+   [
+    "Button",
+    "Multiply"
+   ],
+   [
+    "Button",
+    "4"
+   ],
+   [
+    "Button",
+    "5"
+   ],
+   [
+    "Button",
+    "6"
+   ],
+   [
+    "Button",
+    "Subtract"
+   ],
+   [
+    "Button",
+    "1"
+   ],
+   [
+    "Button",
+    "2"
+   ],
+   [
+    "Button",
+    "3"
+   ],
+   [
+    "Button",
+    "Add"
+   ],
+   [
+    "Button",
+    "Change Sign"
+   ],
+   [
+    "Button",
+    "0"
+   ],
+   [
+    "Button",
+    "Point"
+   ],
+   [
+    "Button",
+    "Equals"
+   ],
+   [
+    "Button",
+    "Show Sidebar"
+   ],
+   [
+    "Button",
+    "Mode"
+   ]
+  ],
+  "bank": [
+   [
+    "Link",
+    "Accounts"
+   ],
+   [
+    "Link",
+    "Payments"
+   ],
+   [
+    "Link",
+    "Cards"
+   ],
+   [
+    "Link",
+    "Statements"
+   ],
+   [
+    "Button",
+    "Freeze card"
+   ],
+   [
+    "Button",
+    "Show PIN"
+   ],
+   [
+    "Row",
+    "Current account, 1,204.50"
+   ],
+   [
+    "Row",
+    "Savings, 8,310.00"
+   ],
+   [
+    "Row",
+    "Coffee shop, -4.20, Today"
+   ],
+   [
+    "Row",
+    "Salary, +3,100.00, Friday"
+   ],
+   [
+    "Button",
+    "Transfer money"
+   ],
+   [
+    "Button",
+    "Download statement"
+   ],
+   [
+    "SearchField",
+    "Search transactions"
+   ],
+   [
+    "Link",
+    "Help and support"
+   ],
+   [
+    "Button",
+    "Message us"
+   ],
+   [
+    "Link",
+    "Log out"
+   ]
+  ],
+  "map": [
+   [
+    "SearchField",
+    "Search"
+   ],
+   [
+    "Button",
+    "Directions"
+   ],
+   [
+    "Button",
+    "Zoom in"
+   ],
+   [
+    "Button",
+    "Zoom out"
+   ],
+   [
+    "Button",
+    "My location"
+   ],
+   [
+    "RadioButton",
+    "Drive"
+   ],
+   [
+    "RadioButton",
+    "Walk"
+   ],
+   [
+    "RadioButton",
+    "Transit"
+   ],
+   [
+    "RadioButton",
+    "Cycle"
+   ],
+   [
+    "Button",
+    "Satellite view"
+   ],
+   [
+    "Button",
+    "Traffic"
+   ],
+   [
+    "Button",
+    "Save place"
+   ],
+   [
+    "Button",
+    "Share place"
+   ],
+   [
+    "Row",
+    "Home"
+   ],
+   [
+    "Row",
+    "Work"
+   ],
+   [
+    "Row",
+    "Recent: Central Station"
+   ],
+   [
+    "Button",
+    "Start navigation"
+   ],
+   [
+    "Button",
+    "Add stop"
+   ]
+  ],
+  "writer": [
+   [
+    "Button",
+    "Bold"
+   ],
+   [
+    "Button",
+    "Italic"
+   ],
+   [
+    "Button",
+    "Underline"
+   ],
+   [
+    "Button",
+    "Align left"
+   ],
+   [
+    "Button",
+    "Align centre"
+   ],
+   [
+    "Button",
+    "Bulleted list"
+   ],
+   [
+    "Button",
+    "Numbered list"
+   ],
+   [
+    "Button",
+    "Insert image"
+   ],
+   [
+    "Button",
+    "Insert table"
+   ],
+   [
+    "Button",
+    "Insert link"
+   ],
+   [
+    "PopUpButton",
+    "Font, Helvetica"
+   ],
+   [
+    "PopUpButton",
+    "Text size, 12"
+   ],
+   [
+    "Button",
+    "Text colour"
+   ],
+   [
+    "Button",
+    "Add comment"
+   ],
+   [
+    "Button",
+    "Track changes"
+   ],
+   [
+    "Button",
+    "Undo"
+   ],
+   [
+    "Button",
+    "Redo"
+   ],
+   [
+    "Button",
+    "Print"
+   ],
+   [
+    "Button",
+    "Spelling and grammar"
+   ],
+   [
+    "TextArea",
+    "Document"
+   ]
+  ],
+  "video": [
+   [
+    "Button",
+    "Pause"
+   ],
+   [
+    "Button",
+    "Back 10 seconds"
+   ],
+   [
+    "Button",
+    "Forward 10 seconds"
+   ],
+   [
+    "Slider",
+    "Volume"
+   ],
+   [
+    "Button",
+    "Subtitles"
+   ],
+   [
+    "Button",
+    "Playback speed"
+   ],
+   [
+    "Button",
+    "Full screen"
+   ],
+   [
+    "Button",
+    "Picture in picture"
+   ],
+   [
+    "Button",
+    "Like"
+   ],
+   [
+    "Button",
+    "Dislike"
+   ],
+   [
+    "Button",
+    "Subscribe"
+   ],
+   [
+    "Button",
+    "Save to Watch later"
+   ],
+   [
+    "Link",
+    "Channel: Field Notes"
+   ],
+   [
+    "Link",
+    "Next: How tides work"
+   ],
+   [
+    "TextField",
+    "Add a comment"
+   ],
+   [
+    "Button",
+    "Settings"
+   ]
+  ],
+  "tasks": [
+   [
+    "Button",
+    "New task"
+   ],
+   [
+    "CheckBox",
+    "Call the plumber"
+   ],
+   [
+    "CheckBox",
+    "Book dentist"
+   ],
+   [
+    "CheckBox",
+    "Renew passport"
+   ],
+   [
+    "Button",
+    "Sort by due date"
+   ],
+   [
+    "Button",
+    "Filter"
+   ],
+   [
+    "RadioButton",
+    "List"
+   ],
+   [
+    "RadioButton",
+    "Board"
+   ],
+   [
+    "RadioButton",
+    "Calendar"
+   ],
+   [
+    "Row",
+    "Inbox"
+   ],
+   [
+    "Row",
+    "Today"
+   ],
+   [
+    "Row",
+    "Upcoming"
+   ],
+   [
+    "Row",
+    "Completed"
+   ],
+   [
+    "Button",
+    "Invite people"
+   ],
+   [
+    "Button",
+    "Set reminder"
+   ],
+   [
+    "SearchField",
+    "Search tasks"
+   ],
+   [
+    "Button",
+    "Project settings"
+   ]
+  ]
+ },
+ "sets": {
+  "A": [
+   {
+    "screen": "S",
+    "say": "open the wifi settings",
+    "want": [
+     "Wi-Fi"
+    ]
+   },
+   {
+    "screen": "S",
+    "say": "I want to change my background picture",
+    "want": [
+     "Wallpaper"
+    ]
+   },
+   {
+    "screen": "S",
+    "say": "make the text bigger for my eyes",
+    "want": [
+     "Accessibility",
+     "Displays"
+    ]
+   },
+   {
+    "screen": "S",
+    "say": "turn down the volume settings",
+    "want": [
+     "Sound"
+    ]
+   },
+   {
+    "screen": "S",
+    "say": "check for macOS updates",
+    "want": [
+     "Software Update"
+    ]
+   },
+   {
+    "screen": "S",
+    "say": "how much disk space is left",
+    "want": [
+     "Storage"
+    ]
+   },
+   {
+    "screen": "S",
+    "say": "change the time zone",
+    "want": [
+     "Date & Time"
+    ]
+   },
+   {
+    "screen": "S",
+    "say": "connect my headphones",
+    "want": [
+     "Bluetooth"
+    ]
+   },
+   {
+    "screen": "S",
+    "say": "stop apps from opening when I log in",
+    "want": [
+     "Login Items & Extensions"
+    ]
+   },
+   {
+    "screen": "S",
+    "say": "search for mouse",
+    "want": [
+     "Search"
+    ]
+   },
+   {
+    "screen": "S",
+    "say": "switch to dark mode",
+    "want": [
+     "Appearance"
+    ]
+   },
+   {
+    "screen": "S",
+    "say": "order a pizza",
+    "want": []
+   },
+   {
+    "screen": "C",
+    "say": "press seven",
+    "want": [
+     "7"
+    ]
+   },
+   {
+    "screen": "C",
+    "say": "hit plus",
+    "want": [
+     "Add"
+    ]
+   },
+   {
+    "screen": "C",
+    "say": "times",
+    "want": [
+     "Multiply"
+    ]
+   },
+   {
+    "screen": "C",
+    "say": "clear everything",
+    "want": [
+     "All Clear"
+    ]
+   },
+   {
+    "screen": "C",
+    "say": "show me the result",
+    "want": [
+     "Equals"
+    ]
+   },
+   {
+    "screen": "C",
+    "say": "press the square root button",
+    "want": []
+   },
+   {
+    "screen": "mail",
+    "say": "answer everyone on this thread",
+    "want": [
+     "Reply All"
+    ]
+   },
+   {
+    "screen": "mail",
+    "say": "open the email about the contract",
+    "want": [
+     "Priya N, Contract draft v3, Monday"
+    ]
+   },
+   {
+    "screen": "mail",
+    "say": "set the subject to Trip plans",
+    "want": [
+     "Subject"
+    ]
+   },
+   {
+    "screen": "mail",
+    "say": "this is spam",
+    "want": [
+     "Move to Junk"
+    ]
+   },
+   {
+    "screen": "mail",
+    "say": "add a file",
+    "want": [
+     "Attach File"
+    ]
+   },
+   {
+    "screen": "mail",
+    "say": "send it to ana@example.com",
+    "want": [
+     "To"
+    ]
+   },
+   {
+    "screen": "mail",
+    "say": "print this email",
+    "want": []
+   },
+   {
+    "screen": "mail",
+    "say": "translate it to French",
+    "want": []
+   },
+   {
+    "screen": "shop",
+    "say": "pick the pink one",
+    "want": [
+     "Pink"
+    ]
+   },
+   {
+    "screen": "shop",
+    "say": "show me what people said about it",
+    "want": [
+     "Reviews (1)"
+    ]
+   },
+   {
+    "screen": "shop",
+    "say": "put it in my basket",
+    "want": [
+     "Add to cart"
+    ]
+   },
+   {
+    "screen": "shop",
+    "say": "save it for later",
+    "want": [
+     "Add to wishlist"
+    ]
+   },
+   {
+    "screen": "shop",
+    "say": "look for instant film",
+    "want": [
+     "Search products"
+    ]
+   },
+   {
+    "screen": "shop",
+    "say": "choose green",
+    "want": []
+   },
+   {
+    "screen": "shop",
+    "say": "apply my coupon code",
+    "want": []
+   },
+   {
+    "screen": "code",
+    "say": "show me the bugs people reported",
+    "want": [
+     "Issues 24"
+    ]
+   },
+   {
+    "screen": "code",
+    "say": "approve this",
+    "want": [
+     "Approve"
+    ]
+   },
+   {
+    "screen": "code",
+    "say": "find the file called main.swift",
+    "want": [
+     "Go to file"
+    ]
+   },
+   {
+    "screen": "code",
+    "say": "see who worked on this",
+    "want": [
+     "Contributors 31"
+    ]
+   },
+   {
+    "screen": "code",
+    "say": "download the source",
+    "want": [
+     "Code, clone or download"
+    ]
+   },
+   {
+    "screen": "code",
+    "say": "delete this repository",
+    "want": []
+   },
+   {
+    "screen": "code",
+    "say": "start a video call",
+    "want": []
+   }
+  ],
+  "B": [
+   {
+    "screen": "chat",
+    "say": "open the conversation with my family",
+    "want": [
+     "Family, Mum: dinner at 7?"
+    ]
+   },
+   {
+    "screen": "chat",
+    "say": "ring them",
+    "want": [
+     "Start audio call"
+    ]
+   },
+   {
+    "screen": "chat",
+    "say": "write I am on my way",
+    "want": [
+     "Type a message"
+    ]
+   },
+   {
+    "screen": "chat",
+    "say": "stop this chat from buzzing me",
+    "want": [
+     "Mute notifications"
+    ]
+   },
+   {
+    "screen": "chat",
+    "say": "add a smiley",
+    "want": [
+     "Emoji"
+    ]
+   },
+   {
+    "screen": "chat",
+    "say": "see what the designers said",
+    "want": [
+     "Design team, 4 new messages"
+    ]
+   },
+   {
+    "screen": "chat",
+    "say": "send a picture",
+    "want": [
+     "Attach photo"
+    ]
+   },
+   {
+    "screen": "chat",
+    "say": "pay Alex twenty dollars",
+    "want": []
+   },
+   {
+    "screen": "cal",
+    "say": "show the whole month",
+    "want": [
+     "Month"
+    ]
+   },
+   {
+    "screen": "cal",
+    "say": "when is my dentist appointment, open it",
+    "want": [
+     "Dentist, Tue 14:00"
+    ]
+   },
+   {
+    "screen": "cal",
+    "say": "schedule something new",
+    "want": [
+     "New Event"
+    ]
+   },
+   {
+    "screen": "cal",
+    "say": "go to the following week",
+    "want": [
+     "Next week"
+    ]
+   },
+   {
+    "screen": "cal",
+    "say": "hide birthdays",
+    "want": [
+     "Birthdays"
+    ]
+   },
+   {
+    "screen": "cal",
+    "say": "jump back to now",
+    "want": [
+     "Today"
+    ]
+   },
+   {
+    "screen": "cal",
+    "say": "look up budget review",
+    "want": [
+     "Search events"
+    ]
+   },
+   {
+    "screen": "cal",
+    "say": "change the font size",
+    "want": []
+   },
+   {
+    "screen": "music",
+    "say": "skip this song",
+    "want": [
+     "Next track"
+    ]
+   },
+   {
+    "screen": "music",
+    "say": "play it in random order",
+    "want": [
+     "Shuffle"
+    ]
+   },
+   {
+    "screen": "music",
+    "say": "find Nina Simone",
+    "want": [
+     "Search"
+    ]
+   },
+   {
+    "screen": "music",
+    "say": "show me the words",
+    "want": [
+     "Lyrics"
+    ]
+   },
+   {
+    "screen": "music",
+    "say": "play this on the living room speaker",
+    "want": [
+     "AirPlay"
+    ]
+   },
+   {
+    "screen": "music",
+    "say": "what is playing after this",
+    "want": [
+     "Up Next queue"
+    ]
+   },
+   {
+    "screen": "music",
+    "say": "go back one song",
+    "want": [
+     "Previous track"
+    ]
+   },
+   {
+    "screen": "music",
+    "say": "buy concert tickets",
+    "want": []
+   },
+   {
+    "screen": "fly",
+    "say": "I am not coming back, just one direction",
+    "want": [
+     "One way"
+    ]
+   },
+   {
+    "screen": "fly",
+    "say": "I am leaving from Madrid",
+    "want": [
+     "From"
+    ]
+   },
+   {
+    "screen": "fly",
+    "say": "no stopovers please",
+    "want": [
+     "Direct flights only"
+    ]
+   },
+   {
+    "screen": "fly",
+    "say": "I want business class",
+    "want": [
+     "Cabin, Economy"
+    ]
+   },
+   {
+    "screen": "fly",
+    "say": "there are two of us",
+    "want": [
+     "Passengers, 1 adult"
+    ]
+   },
+   {
+    "screen": "fly",
+    "say": "how many bags can I bring",
+    "want": [
+     "Baggage allowance"
+    ]
+   },
+   {
+    "screen": "fly",
+    "say": "is my plane on time",
+    "want": [
+     "Flight status"
+    ]
+   },
+   {
+    "screen": "fly",
+    "say": "book a hotel",
+    "want": []
+   },
+   {
+    "screen": "files",
+    "say": "open the invoice",
+    "want": [
+     "Invoice March.pdf"
+    ]
+   },
+   {
+    "screen": "files",
+    "say": "make a new folder",
+    "want": [
+     "New Folder"
+    ]
+   },
+   {
+    "screen": "files",
+    "say": "show my downloads",
+    "want": [
+     "Downloads"
+    ]
+   },
+   {
+    "screen": "files",
+    "say": "throw this away",
+    "want": [
+     "Move to Trash"
+    ]
+   },
+   {
+    "screen": "files",
+    "say": "open the spreadsheet",
+    "want": [
+     "budget.xlsx"
+    ]
+   },
+   {
+    "screen": "files",
+    "say": "look for passport scan",
+    "want": [
+     "Search"
+    ]
+   },
+   {
+    "screen": "files",
+    "say": "compress this into a zip",
+    "want": []
+   },
+   {
+    "screen": "files",
+    "say": "play the next episode",
+    "want": []
+   }
+  ],
+  "C": [
+   {
+    "screen": "bank",
+    "say": "lock my card, I lost it",
+    "want": [
+     "Freeze card"
+    ]
+   },
+   {
+    "screen": "bank",
+    "say": "how much have I saved",
+    "want": [
+     "Savings, 8,310.00"
+    ]
+   },
+   {
+    "screen": "bank",
+    "say": "send money to someone",
+    "want": [
+     "Transfer money",
+     "Payments"
+    ]
+   },
+   {
+    "screen": "bank",
+    "say": "did my wages arrive",
+    "want": [
+     "Salary, +3,100.00, Friday"
+    ]
+   },
+   {
+    "screen": "bank",
+    "say": "I forgot my card code",
+    "want": [
+     "Show PIN"
+    ]
+   },
+   {
+    "screen": "bank",
+    "say": "talk to somebody",
+    "want": [
+     "Message us",
+     "Help and support"
+    ]
+   },
+   {
+    "screen": "bank",
+    "say": "get last month's paperwork as a file",
+    "want": [
+     "Download statement",
+     "Statements"
+    ]
+   },
+   {
+    "screen": "bank",
+    "say": "apply for a mortgage",
+    "want": []
+   },
+   {
+    "screen": "map",
+    "say": "how do I get there",
+    "want": [
+     "Directions"
+    ]
+   },
+   {
+    "screen": "map",
+    "say": "go by bike",
+    "want": [
+     "Cycle"
+    ]
+   },
+   {
+    "screen": "map",
+    "say": "take the bus",
+    "want": [
+     "Transit"
+    ]
+   },
+   {
+    "screen": "map",
+    "say": "where am I",
+    "want": [
+     "My location"
+    ]
+   },
+   {
+    "screen": "map",
+    "say": "get closer",
+    "want": [
+     "Zoom in"
+    ]
+   },
+   {
+    "screen": "map",
+    "say": "show the photo view from above",
+    "want": [
+     "Satellite view"
+    ]
+   },
+   {
+    "screen": "map",
+    "say": "are the roads busy",
+    "want": [
+     "Traffic"
+    ]
+   },
+   {
+    "screen": "map",
+    "say": "order a taxi",
+    "want": []
+   },
+   {
+    "screen": "writer",
+    "say": "put this in the middle",
+    "want": [
+     "Align centre"
+    ]
+   },
+   {
+    "screen": "writer",
+    "say": "make it slanted",
+    "want": [
+     "Italic"
+    ]
+   },
+   {
+    "screen": "writer",
+    "say": "add a picture",
+    "want": [
+     "Insert image"
+    ]
+   },
+   {
+    "screen": "writer",
+    "say": "check for typos",
+    "want": [
+     "Spelling and grammar"
+    ]
+   },
+   {
+    "screen": "writer",
+    "say": "take that back",
+    "want": [
+     "Undo"
+    ]
+   },
+   {
+    "screen": "writer",
+    "say": "change the colour of the words",
+    "want": [
+     "Text colour"
+    ]
+   },
+   {
+    "screen": "writer",
+    "say": "leave a note for the reviewer",
+    "want": [
+     "Add comment"
+    ]
+   },
+   {
+    "screen": "writer",
+    "say": "translate this to German",
+    "want": []
+   },
+   {
+    "screen": "video",
+    "say": "stop for a second",
+    "want": [
+     "Pause"
+    ]
+   },
+   {
+    "screen": "video",
+    "say": "turn on captions",
+    "want": [
+     "Subtitles"
+    ]
+   },
+   {
+    "screen": "video",
+    "say": "make it fill the screen",
+    "want": [
+     "Full screen"
+    ]
+   },
+   {
+    "screen": "video",
+    "say": "go faster",
+    "want": [
+     "Playback speed"
+    ]
+   },
+   {
+    "screen": "video",
+    "say": "I missed that, go back a little",
+    "want": [
+     "Back 10 seconds"
+    ]
+   },
+   {
+    "screen": "video",
+    "say": "watch this later",
+    "want": [
+     "Save to Watch later"
+    ]
+   },
+   {
+    "screen": "video",
+    "say": "play the next one",
+    "want": [
+     "Next: How tides work"
+    ]
+   },
+   {
+    "screen": "video",
+    "say": "download this video",
+    "want": []
+   },
+   {
+    "screen": "tasks",
+    "say": "I called the plumber",
+    "want": [
+     "Call the plumber"
+    ]
+   },
+   {
+    "screen": "tasks",
+    "say": "what do I have to do today",
+    "want": [
+     "Today"
+    ]
+   },
+   {
+    "screen": "tasks",
+    "say": "add something to do",
+    "want": [
+     "New task"
+    ]
+   },
+   {
+    "screen": "tasks",
+    "say": "remind me about this",
+    "want": [
+     "Set reminder"
+    ]
+   },
+   {
+    "screen": "tasks",
+    "say": "show what I already finished",
+    "want": [
+     "Completed"
+    ]
+   },
+   {
+    "screen": "tasks",
+    "say": "see it as columns",
+    "want": [
+     "Board"
+    ]
+   },
+   {
+    "screen": "tasks",
+    "say": "bring in my colleague",
+    "want": [
+     "Invite people"
+    ]
+   },
+   {
+    "screen": "tasks",
+    "say": "start a timer",
+    "want": []
+   }
+  ]
+ }
+}

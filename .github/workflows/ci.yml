@@ -1,0 +1,21 @@
+name: CI
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: macos-26
+    steps:
+      - uses: actions/checkout@v4
+      - run: swift build
+      - run: swift test
+      - name: The iPhone and iPad app builds
+        run: xcodebuild -project ios/LordMouseRemote.xcodeproj -scheme LordMouseRemote -destination 'generic/platform=iOS Simulator' CODE_SIGNING_ALLOWED=NO -quiet build
+      - name: Networking, screen capture and sockets stay in their own files
+        run: |
+          ! grep -rnE "URLSession|NWConnection|CFSocket|CFStream|AF_INET|getaddrinfo" Sources --exclude=Cloud.swift --exclude=Usage.swift --exclude=Update.swift --exclude=Relay.swift
+          ! grep -rnE "ScreenCaptureKit|SCStream|SCScreenshotManager|SCShareableContent|CGWindowListCreateImage|CGDisplayCreateImage|CGRequestScreenCaptureAccess" Sources --exclude=Eyes.swift
+          ! grep -rnE "AF_UNIX|sockaddr|SOCK_STREAM" Sources --exclude=Bridge.swift
+          ! grep -rnE "AF_INET" Sources

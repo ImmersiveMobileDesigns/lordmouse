@@ -1,0 +1,150 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "NSMicrophoneUsageDescription" : {
+      "comment" : "Shown when macOS asks to let LordMouse use the microphone.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "LordMouse hört zu, solange du das Tastenkürzel gedrückt hältst, oder auf deine Aktivierungsphrase, wenn du sie einschaltest. Sprache wird auf diesem Mac in Text umgewandelt und nie aufgezeichnet."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "LordMouse listens while you hold the shortcut, or for your wake phrase if you turn that on. Speech is turned into text on this Mac and never recorded."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "LordMouse escucha mientras mantienes pulsado el atajo, o espera tu frase de activación si la activas. La voz se convierte en texto en este Mac y nunca se graba."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "LordMouse écoute pendant que vous maintenez le raccourci, ou guette votre phrase d’activation si vous l’activez. La parole est convertie en texte sur ce Mac et n’est jamais enregistrée."
+          }
+        },
+        "hi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "LordMouse तब सुनता है जब आप शॉर्टकट दबाए रखते हैं, या अगर आपने वेक फ़्रेज़ चालू किया है तो उसे सुनता है। बोली गई बातें इसी Mac पर टेक्स्ट में बदली जाती हैं और कभी रिकॉर्ड नहीं होतीं।"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "LordMouse ascolta mentre tieni premuta l’abbreviazione, oppure attende la tua frase di attivazione se la attivi. La voce viene trasformata in testo su questo Mac e non viene mai registrata."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "LordMouseは、ショートカットを長押ししている間、またはオンにした場合は起動フレーズを聞き取ります。音声はこのMac上でテキストに変換され、録音されることはありません。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "LordMouse는 단축키를 길게 누르고 있는 동안, 또는 호출어를 켠 경우 호출어를 듣습니다. 음성은 이 Mac에서 텍스트로 변환되며 녹음되지 않습니다."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "LordMouse luistert terwijl je de toetscombinatie ingedrukt houdt, of naar je activeringszin als je die aanzet. Spraak wordt op deze Mac omgezet in tekst en nooit opgenomen."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "O LordMouse ouve enquanto você mantém o atalho pressionado, ou espera sua frase de ativação se você ativá-la. A fala é convertida em texto neste Mac e nunca é gravada."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "按住快捷键时，或打开唤醒词后，LordMouse会聆听。语音在这台Mac上转换为文字，绝不会被录音。"
+          }
+        }
+      }
+    },
+    "NSSpeechRecognitionUsageDescription" : {
+      "comment" : "Shown when macOS asks to let LordMouse use speech recognition.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sprache wird auf diesem Mac in Text umgewandelt."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Speech is turned into text on this Mac."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "La voz se convierte en texto en este Mac."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "La parole est convertie en texte sur ce Mac."
+          }
+        },
+        "hi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "बोली गई बातें इसी Mac पर टेक्स्ट में बदली जाती हैं।"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "La voce viene trasformata in testo su questo Mac."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "音声はこのMac上でテキストに変換されます。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "음성은 이 Mac에서 텍스트로 변환됩니다."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Spraak wordt op deze Mac omgezet in tekst."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A fala é convertida em texto neste Mac."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "语音在这台Mac上转换为文字。"
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.0"
+}

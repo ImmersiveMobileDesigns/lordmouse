@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LordMouse: tell your Mac what to do</title>
+<meta name="description" content="Hold one shortcut, say what you want, and LordMouse presses the right button in the app you're using. Works with Apple Intelligence, Claude and other AIs. Free, open source, and private by default.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="LordMouse: tell your Mac what to do">
+<meta property="og:description" content="Free, open source, and private by default. Works with Apple Intelligence on your Mac, or Claude and other AIs.">
+<meta property="og:url" content="https://lordmouse.com/">
+<meta property="og:image" content="https://lordmouse.com/social.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="theme-color" content="#FFD660">
+<style>
+:root{
+  --ink:#221A2E; --ink2:#5B4E66; --paper:#FFFBF1; --card:#FFFFFF; --line:#EDE3CC;
+  --amber1:#FFE48A; --amber2:#FFC23A; --amber3:#F59E1B; --pink:#F26D8A; --lav:#ECE8F2; --ring:#0A84FF;
+  --radius:22px; --shadow:0 18px 50px -20px rgba(80,50,0,.35);
+  --round: ui-rounded, "SF Pro Rounded", -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
+  --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
+}
+@media (prefers-color-scheme: dark){
+  :root{ --ink:#F6F0E4; --ink2:#C5B9CF; --paper:#17121C; --card:#221B29; --line:#362C40; --lav:#2E2638; --shadow:0 18px 50px -20px rgba(0,0,0,.7); }
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.55 var(--sans)}
+a{color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:var(--round);line-height:1.08;letter-spacing:-.02em;margin:0}
+kbd{font:600 .9em var(--sans);background:var(--lav);border:1px solid var(--line);border-bottom-width:2px;border-radius:7px;padding:.05em .4em;white-space:nowrap}
+
+/* nav */
+nav{display:flex;align-items:center;justify-content:space-between;padding:18px 0}
+.brand{display:flex;align-items:center;gap:10px;font:700 20px var(--round);text-decoration:none}
+.brand img{width:36px;height:36px}
+nav .links{display:flex;gap:22px;align-items:center;font-weight:600;font-size:15px}
+nav .links a{text-decoration:none;opacity:.8}
+nav .links a:hover{opacity:1}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;gap:10px;font:700 17px var(--round);padding:15px 24px;border-radius:999px;text-decoration:none;transition:transform .15s ease, box-shadow .15s ease}
+.btn:hover{transform:translateY(-1px)}
+.btn.primary{background:#221A2E;color:#FFF6DD;box-shadow:0 10px 24px -10px rgba(34,26,46,.7)}
+.btn.ghost{border:2px solid currentColor;padding:13px 22px}
+@media (prefers-color-scheme: dark){ .btn.primary{background:#FFC23A;color:#221A2E} }
+.btn svg{width:20px;height:20px}
+
+/* hero */
+.hero{background:linear-gradient(180deg,var(--amber1),var(--amber2) 70%,#F7B02A);color:#221A2E;border-radius:0 0 48px 48px;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.05fr 1fr;gap:48px;align-items:center;padding-top:8px;padding-bottom:72px}
+.hero nav{grid-column:1/-1}
+.hero h1{font-size:clamp(44px,6.2vw,76px);font-weight:800}
+.hero .lead{font-size:clamp(18px,2vw,21px);margin:22px 0 30px;max-width:34em;color:#3B2F45}
+.hero .cta{display:flex;gap:14px;flex-wrap:wrap}
+.hero .btn.primary{background:#221A2E;color:#FFF6DD}
+.hero .fine{margin-top:16px;font-size:14px;color:#5A4A2E}
+.hero kbd{background:#FFF3C9;border-color:#E8B94A;color:#221A2E}
+
+/* demo */
+.demo{position:relative;justify-self:center;width:min(100%,500px)}
+.win{background:#fff;border-radius:16px;box-shadow:0 30px 60px -25px rgba(70,40,0,.55);overflow:hidden;color:#221A2E}
+.bar{display:flex;align-items:center;gap:7px;padding:11px 14px;background:#F3F0F6;border-bottom:1px solid #E6E1EC;font:600 13px var(--sans)}
+.bar i{width:11px;height:11px;border-radius:50%;background:#FF5F57}.bar i:nth-child(2){background:#FEBC2E}.bar i:nth-child(3){background:#28C840}
+.bar .url{margin-left:12px;flex:1;background:#fff;border-radius:7px;padding:3px 10px;color:#7B7186;font-weight:500}
+.bar .cart{display:inline-flex;align-items:center;gap:5px}
+.cart .count{position:relative;display:inline-block;min-width:20px;height:20px;border-radius:10px;background:#221A2E;color:#fff;font-size:12px;text-align:center;line-height:20px}
+.count .n1{position:absolute;inset:0;opacity:0;background:#E8364F;border-radius:10px}
+.product{display:grid;grid-template-columns:150px 1fr;gap:20px;padding:22px 22px 48px}
+.photo{aspect-ratio:1;border-radius:14px;background:linear-gradient(160deg,#9CC9FF,#4C8DF0);position:relative}
+.photo:before{content:"";position:absolute;left:22%;top:30%;width:56%;aspect-ratio:1;border-radius:50%;background:#1E2B44;box-shadow:inset 0 0 0 9px #D9E6F7}
+.photo:after{content:"";position:absolute;right:14%;top:12%;width:14%;height:9%;border-radius:4px;background:#fff;opacity:.85}
+.info h4{margin:2px 0 2px;font:700 19px var(--round)}
+.info .price{color:#6D6378;margin:0 0 12px}
+.sw{display:inline-block;width:22px;height:22px;border-radius:50%;margin-right:6px;border:2px solid #fff;box-shadow:0 0 0 1px #D8D2DE}
+.sw-blue{background:#4C8DF0;box-shadow:0 0 0 2px #221A2E}.sw-pink{background:#F59AB0}.sw-mint{background:#8ED9B8}
+.buywrap{position:relative;display:inline-block;margin-top:16px}
+.buy{font:700 15px var(--sans);background:#FFC23A;color:#221A2E;border:0;border-radius:10px;padding:11px 18px}
+.ring{position:absolute;inset:-6px;border:3px solid var(--ring);border-radius:13px;opacity:0}
+.pointer{position:absolute;right:34px;top:112px;width:24px;filter:drop-shadow(0 2px 2px rgba(0,0,0,.25))}
+.panel{position:relative;margin:-26px auto 0;width:88%;background:rgba(255,255,255,.82);-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px);border:1px solid rgba(34,26,46,.12);border-radius:18px;padding:14px 18px;box-shadow:0 14px 34px -14px rgba(40,20,0,.45);min-height:58px;color:#221A2E}
+.p{display:flex;align-items:center;gap:12px;font-size:17px}
+.p.done{position:absolute;inset:14px 18px;opacity:0}
+.dot{width:12px;height:12px;border-radius:50%;background:var(--ring);flex:none}
+.said{white-space:nowrap;overflow:hidden;clip-path:inset(0 100% 0 0)}
+.tick{display:inline-grid;place-items:center;width:22px;height:22px;border-radius:50%;background:#34C759;color:#fff;font-size:14px;font-weight:800;flex:none}
+.cap{text-align:center;font:600 14px var(--sans);color:#5A4A2E;margin:14px 0 0}
+
+@media (prefers-reduced-motion: no-preference){
+  .dot{animation:pulse 1s ease-in-out infinite}
+  .said{animation:type 9s steps(30) infinite}
+  .p.listen{animation:listen 9s infinite}
+  .p.done{animation:done 9s infinite}
+  .ring{animation:ring 9s infinite}
+  .buy{animation:press 9s infinite}
+  .count .n1{animation:count 9s infinite}
+}
+@media (prefers-reduced-motion: reduce){
+  .said{clip-path:none}.p.listen{opacity:0}.p.done{opacity:1}.count .n1{opacity:1}
+}
+@keyframes pulse{50%{transform:scale(1.5)}}
+@keyframes type{0%,8%{clip-path:inset(0 100% 0 0)}38%,100%{clip-path:inset(0 0 0 0)}}
+@keyframes listen{0%,46%{opacity:1}50%,96%{opacity:0}100%{opacity:1}}
+@keyframes done{0%,50%{opacity:0}54%,94%{opacity:1}98%,100%{opacity:0}}
+@keyframes ring{0%,42%{opacity:0}45%,70%{opacity:1}76%,100%{opacity:0}}
+@keyframes press{0%,46%{transform:none;filter:none}48%{transform:scale(.95);filter:brightness(.9)}51%,100%{transform:none;filter:none}}
+@keyframes count{0%,50%{opacity:0}52%,96%{opacity:1}100%{opacity:0}}
+
+/* sections */
+section{padding:96px 0}
+.kicker{font:700 14px var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--amber3)}
+h2{font-size:clamp(34px,4.4vw,52px);font-weight:800;margin:10px 0 18px}
+.sub{font-size:19px;color:var(--ink2);max-width:40em;margin:0}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:44px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:28px;box-shadow:var(--shadow)}
+.card .num{display:inline-grid;place-items:center;width:40px;height:40px;border-radius:12px;background:var(--amber2);color:#221A2E;font:800 19px var(--round);margin-bottom:16px}
+.card h3{font-size:23px;margin-bottom:8px}
+.card p{margin:0;color:var(--ink2)}
+.card q{font-style:italic}
+.card .num svg{width:22px;height:22px;fill:none;stroke:#221A2E;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+
+.private{background:#221A2E;color:#F6F0E4;border-radius:48px;padding:80px 48px}
+@media (prefers-color-scheme: dark){ .private{background:#0F0B13;border:1px solid var(--line)} }
+.private .sub{color:#CFC4D8}
+.private .kicker{color:#FFC23A}
+.list{display:grid;grid-template-columns:repeat(2,1fr);gap:18px 36px;margin-top:40px}
+.item{display:flex;gap:16px}
+.item .ic{flex:none;width:44px;height:44px;border-radius:14px;background:#33283F;display:grid;place-items:center}
+.item .ic svg{width:22px;height:22px;stroke:#FFC23A;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.item h3{font-size:20px;margin:2px 0 4px}
+.item p{margin:0;color:#CFC4D8}
+
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:40px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:26px}
+.stat b{display:block;font:800 46px var(--round);letter-spacing:-.02em}
+.stat span{color:var(--ink2)}
+.limits{margin-top:26px;background:var(--lav);border-radius:var(--radius);padding:24px 28px}
+.limits h3{font-size:20px;margin-bottom:8px}
+.limits ul{margin:0;padding-left:20px;color:var(--ink2)}
+.limits li{margin:4px 0}
+
+.faq{max-width:780px}
+details{border-bottom:1px solid var(--line);padding:18px 0}
+summary{cursor:pointer;font:700 19px var(--round);list-style:none;display:flex;justify-content:space-between;gap:16px}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";font-weight:400;font-size:26px;line-height:1;color:var(--amber3)}
+details[open] summary:after{content:"–"}
+details p{margin:10px 0 0;color:var(--ink2)}
+
+.final{text-align:center;padding:90px 24px;background:linear-gradient(180deg,var(--amber1),var(--amber2));color:#221A2E;border-radius:48px;margin:0 24px}
+.final img{width:120px;height:120px}
+.final h2{margin:18px 0 10px}
+.final p{margin:0 0 28px;color:#3B2F45;font-size:19px}
+.final .btn.primary{background:#221A2E;color:#FFF6DD}
+
+footer{padding:44px 0 56px;font-size:15px;color:var(--ink2)}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+footer a{text-decoration:none;font-weight:600;color:var(--ink)}
+footer nav{display:flex;gap:20px;padding:0}
+
+@media (max-width:900px){
+  .hero .wrap{grid-template-columns:1fr;gap:36px;padding-bottom:56px}
+  .grid3,.stats{grid-template-columns:1fr}
+  .list{grid-template-columns:1fr}
+  section{padding:72px 0}
+  nav .links .hide-s{display:none}
+}
+@media (max-width:520px){
+  .product{grid-template-columns:110px 1fr;gap:14px;padding:16px 16px 42px}
+  .panel{width:94%;padding:12px 14px}.p{font-size:15px}
+  .private,.final{border-radius:32px}
+  .private{padding:56px 20px}
+  .final{margin:0 12px}
+}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <nav aria-label="Main">
+      <a class="brand" href="#"><img src="icon.png" alt="">LordMouse</a>
+      <div class="links">
+        <a class="hide-s" href="#how">How it works</a>
+        <a class="hide-s" href="#faq">Questions</a>
+        <a href="/stats">Stats</a>
+        <a href="https://github.com/ImmersiveMobileDesigns/lordmouse">GitHub</a>
+      </div>
+    </nav>
+    <div>
+      <h1>Tell your Mac what to do.</h1>
+      <p class="lead">Hold <kbd>⌃</kbd> <kbd>⌥</kbd> <kbd>Space</kbd> and say it. LordMouse presses the right button in the app you're using. Free, open source, and private by default.</p>
+      <div class="cta">
+        <a class="btn primary" href="https://github.com/ImmersiveMobileDesigns/lordmouse/releases/latest/download/LordMouse.dmg">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v12M6 11l6 6 6-6M5 20h14"/></svg>Download for Mac</a>
+        <a class="btn ghost" href="https://github.com/ImmersiveMobileDesigns/lordmouse">View the code</a>
+      </div>
+      <p class="fine">Free · Version 0.1.0 · macOS 14 or later · Apple silicon and Intel</p>
+    </div>
+    <div class="demo" role="img" aria-label="Illustration: someone says “put the blue one in my basket” and LordMouse presses Add to Basket, while the pointer stays still.">
+      <div class="win">
+        <div class="bar"><i></i><i></i><i></i><span class="url">shop.example</span><span class="cart">Basket <span class="count">0<span class="n1">1</span></span></span></div>
+        <div class="product">
+          <div class="photo"></div>
+          <div class="info">
+            <h4>Instant Camera</h4>
+            <p class="price">£79</p>
+            <span class="sw sw-blue"></span><span class="sw sw-pink"></span><span class="sw sw-mint"></span><br>
+            <span class="buywrap"><button class="buy" tabindex="-1">Add to Basket</button><span class="ring"></span></span>
+          </div>
+        </div>
+        <svg class="pointer" viewBox="0 0 12 19" aria-hidden="true"><path d="M1 1v15l3.6-3.3 2.6 6 2.2-.9-2.5-5.9H12Z" fill="#fff" stroke="#221A2E" stroke-width="1.2" stroke-linejoin="round"/></svg>
+      </div>
+      <div class="panel">
+        <div class="p listen"><span class="dot"></span><span class="said">put the blue one in my basket</span></div>
+        <div class="p done"><span class="tick">✓</span>Pressed Add to Basket</div>
+      </div>
+      <p class="cap">The pointer never moves.</p>
+    </div>
+  </div>
+</header>
+
+<main>
+<section id="how">
+  <div class="wrap">
+    <div class="kicker">How it works</div>
+    <h2>Lord Mouse needs no hand.</h2>
+    <p class="sub">No clicking around menus. Say what you want, in your own words.</p>
+    <div class="grid3">
+      <div class="card"><div class="num">1</div><h3>Say it</h3><p>Hold <kbd>⌃⌥Space</kbd> and talk, or tap it and type. <q>Make it bold.</q> <q>Open Calculator, then press six.</q></p></div>
+      <div class="card"><div class="num">2</div><h3>It finds the button</h3><p>It reads the names of the controls in the app in front, the way a screen reader does, and picks the one you mean.</p></div>
+      <div class="card"><div class="num">3</div><h3>It checks</h3><p>It says “done” only after it sees the app change. If nothing fits, it says so and presses nothing.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="mac">
+  <div class="wrap">
+    <div class="kicker">Made for the Mac</div>
+    <h2>Works the moment you open it.</h2>
+    <p class="sub">LordMouse is a native Mac app, built only on Apple's own frameworks. It's signed and notarized by Apple, so it installs like any other app.</p>
+    <div class="grid3">
+      <div class="card"><div class="num"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7Z"/></svg></div><h3>Works out of the box</h3><p>It uses the Apple Intelligence and speech recognition already in macOS. No API key, no account, and no AI model to set up.</p></div>
+      <div class="card"><div class="num"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z"/><path d="M3 3l18 18"/></svg></div><h3>Keeps your screen private</h3><p>It reads the names of buttons, the way a screen reader does, instead of sending pictures of your screen. Pictures go to a cloud AI only if you turn that on.</p></div>
+      <div class="card"><div class="num"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3v15l4-3.6 3 6.6 2.6-1.1-3-6.5H17Z"/></svg></div><h3>Leaves your mouse alone</h3><p>It presses buttons by name in the background, so your pointer stays where you left it and you can keep working. Only clicks by position, which need screen pictures on, move it for a moment and put it back.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="more">
+  <div class="wrap">
+    <div class="kicker">When you want more</div>
+    <h2>Bring the AI you like.</h2>
+    <p class="sub">Apple Intelligence handles quick commands on your Mac. Add Claude or another AI in Settings for bigger jobs.</p>
+    <div class="grid3">
+      <div class="card"><h3>Goals, not just clicks</h3><p><q>Find a flight to Rome next Friday and show me the cheapest.</q> It looks, acts, checks and carries on until it's done. Works with Claude, OpenAI, Gemini, OpenRouter, Ollama and more, with your own key.</p></div>
+      <div class="card"><h3>Answers, out loud</h3><p><q>What's the total?</q> It reads the window and tells you. Turn on spoken answers, or start a conversation and talk back and forth hands-free.</p></div>
+      <div class="card"><h3>Works with Claude Code</h3><p>Let Claude Code look at and use your Mac apps through LordMouse. You approve each session on screen, and risky steps still ask you first.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="private wrap" style="max-width:1072px">
+  <div>
+    <div class="kicker">Private by default</div>
+    <h2>Your screen stays yours.</h2>
+    <p class="sub">Out of the box, LordMouse uses the AI and speech recognition built into macOS, and nothing you say or see leaves your Mac. A cloud AI is your choice, never a requirement.</p>
+    <div class="list">
+      <div class="item"><div class="ic"><svg viewBox="0 0 24 24"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z"/><path d="M3 3l18 18"/></svg></div><div><h3>No pictures unless you say so</h3><p>It reads button names, not pictures. Screen pictures stay off unless you turn them on for a cloud AI, and they're never saved.</p></div></div>
+      <div class="item"><div class="ic"><svg viewBox="0 0 24 24"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg></div><div><h3>Nothing sent, unless you choose</h3><p>With Apple Intelligence your requests stay on your Mac. With a cloud AI, only your request and the words in the window go to it. Never password fields. Anonymous usage counts only if you say yes.</p></div></div>
+      <div class="item"><div class="ic"><svg viewBox="0 0 24 24"><path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7Z"/><path d="M9 12l2 2 4-4"/></svg></div><div><h3>Asks before anything risky</h3><p>Sending, deleting, paying and quitting always ask first, whichever AI chose the step. It never types into password fields, and asks before typing words you didn't say.</p></div></div>
+      <div class="item"><div class="ic"><svg viewBox="0 0 24 24"><path d="M20 12a8 8 0 1 1-16 0 8 8 0 0 1 16 0Z"/><path d="M9 9.5h6M9 14.5h6"/></svg></div><div><h3>Free, with no account</h3><p>No sign-up and no subscription. Bring your own key only if you want a cloud AI. The code is open under the MIT licence.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="kicker">Honest numbers</div>
+    <h2>Quick, and upfront about misses.</h2>
+    <p class="sub">Measured on an M4 Pro with Apple Intelligence. Every attempt counts.</p>
+    <div class="stats">
+      <div class="stat"><b>67 of 80</b><span>new requests in indirect wording, like “put this in the middle”, chose the right control</span></div>
+      <div class="stat"><b>0.4 s</b><span>to choose a control, after you stop talking</span></div>
+      <div class="stat"><b>30 of 30</b><span>actions on a test shop page, checked against the page</span></div>
+    </div>
+    <div class="limits">
+      <h3>What it can't do yet</h3>
+      <ul>
+        <li>Long goals with Apple Intelligence alone. Without a cloud AI it does one step per phrase, and you join steps with “then”.</li>
+        <li>Things an app doesn't name, such as games and drawings, unless you let a cloud AI see the screen.</li>
+        <li>Always choose right. About one indirect request in six misses, which is why risky actions ask first.</li>
+        <li>Windows or Linux. It's built on Apple's frameworks.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap faq">
+    <div class="kicker">Questions</div>
+    <h2>Good to know</h2>
+    <details><summary>Is it really free?</summary><p>Yes. No trial, no subscription and no account. The code is <a href="https://github.com/ImmersiveMobileDesigns/lordmouse">on GitHub</a> under the MIT licence.</p></details>
+    <details><summary>Which Macs does it work on?</summary><p>Any Mac with macOS 14 Sonoma or later, Apple silicon or Intel. On a Mac with Apple silicon and macOS 26 or later, it can use Apple Intelligence, so nothing leaves your Mac. On other Macs, pick a cloud AI like Claude, or run one on your Mac with Ollama or LM Studio. Exact requests like “press Send” work without any AI.</p></details>
+    <details><summary>Why isn't it in the Mac App Store?</summary><p>App Store apps can't use the Accessibility features LordMouse needs to press buttons in other apps. Downloads from this site are signed and notarized by Apple, so your Mac checks them before they open.</p></details>
+    <details><summary>What does it ask permission for?</summary><p>Accessibility (called System &amp; App Protection Override from macOS 27.3, where you pick which apps it may control), so it can read button names and press them, and the microphone, only while you talk to it, or for your wake phrase if you turn that on. You can skip the microphone and type instead. Screen Recording only if you turn on “Let it see the screen”.</p></details>
+    <details><summary>Do I need an API key?</summary><p>No. LordMouse works with Apple Intelligence on your Mac. A key is only for when you want Claude, OpenAI, Gemini or another cloud AI for longer, multi-step goals. You pay that service directly, and the key stays in your Mac's keychain.</p></details>
+    <details><summary>What does a cloud AI see?</summary><p>While a request runs: what you asked, the app's name, and the names and text of what's in its window. Never what's in password fields. A picture of the window only if you turned on “Let it see the screen”. Simple commands, like “press Export”, never go to the cloud AI.</p></details>
+    <details><summary>How do I use it from Claude Code or another AI app?</summary><p>In LordMouse Settings, open Connections, turn on “Let AI agents use LordMouse”, and click Connect next to Claude Code, Claude for Mac, Codex, Cursor, VS Code, Windsurf or OpenCode. LordMouse asks you on screen before each new session, and before anything risky.</p></details>
+    <details><summary>Can I use it from my phone?</summary><p>Yes, from anywhere. Turn on “Control from your phone” in Settings, then Connections, and scan the code with your iPhone or Android phone. It opens LordMouse Remote in your browser, which you can add to your home screen. Everything between your phone and Mac is encrypted end to end, you approve each phone on your Mac, and anything risky still asks first, on your phone.</p></details>
+    <details><summary>Does LordMouse collect anything?</summary><p>Only if you agree. When you set it up, LordMouse asks whether to send anonymous usage counts once a day: how many requests there were and how they went, the app and macOS versions, and which kind of AI you chose. Never what you said, typed or saw, which apps you used, or your key. Settings shows exactly what's sent, and you can turn it off at any time. This website counts visits without cookies or stored addresses. All of it is public at <a href="/stats">lordmouse.com/stats</a>. The details are in the <a href="/privacy">privacy policy</a>.</p></details>
+    <details><summary>How do I update?</summary><p>LordMouse checks for new versions once a day and offers to install them. It only installs versions signed by its developer. You can also choose Check for Updates from its menu, or turn the daily check off in Settings.</p></details>
+    <details><summary>It pressed the wrong thing. What now?</summary><p>Please <a href="https://github.com/ImmersiveMobileDesigns/lordmouse/issues/new?template=wrong-action.yml">tell us</a> which app you were in and exactly what you said. Those reports decide what gets fixed next.</p></details>
+  </div>
+</section>
+
+<div class="final">
+  <img src="icon.png" alt="LordMouse icon">
+  <h2>Give your mouse the day off.</h2>
+  <p>Free for every Mac with macOS 14 or later.</p>
+  <a class="btn primary" href="https://github.com/ImmersiveMobileDesigns/lordmouse/releases/latest/download/LordMouse.dmg">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v12M6 11l6 6 6-6M5 20h14"/></svg>Download for Mac</a>
+</div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>LordMouse is made by <a href="https://imobiledesigns.com">Immersive Mobile Designs</a>. © 2026.</span>
+    <nav aria-label="Footer">
+      <a href="https://github.com/ImmersiveMobileDesigns/lordmouse">GitHub</a>
+      <a href="https://github.com/ImmersiveMobileDesigns/lordmouse/releases">Releases</a>
+      <a href="/stats">Stats</a>
+      <a href="/privacy">Privacy</a>
+      <a href="https://github.com/ImmersiveMobileDesigns/lordmouse/blob/main/LICENSE">MIT licence</a>
+    </nav>
+  </div>
+</footer>
+<script>
+// Counts this visit and clicks on Download for the public numbers at /stats. No cookies, nothing stored on
+// your device, and no IP address kept. Browsers that ask not to be tracked aren't counted.
+(() => {
+  if (location.hostname !== "lordmouse.com" || navigator.globalPrivacyControl || navigator.doNotTrack === "1" || !navigator.sendBeacon) return;
+  const q = new URLSearchParams(location.search), src = q.get("ref") || q.get("utm_source") || "";
+  const send = p => navigator.sendBeacon("/api/hit", JSON.stringify({ p, ref: document.referrer, src }));
+  send("/");
+  document.querySelectorAll('a[href$="LordMouse.dmg"]').forEach(a => a.addEventListener("click", () => send("/download")));
+})();
+</script>
+</body>
+</html>
